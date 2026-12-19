@@ -1,0 +1,554 @@
+{
+  "home": {
+    "seo": {
+      "title": "Performance Marketing Agency for D2C | Blackcoffee Media",
+      "description": "250+ brands trust Blackcoffee Media with performance marketing, SEO and AI search, creative, websites and retention. Senior specialists in Mumbai and Vadodara."
+    },
+    "hero": {
+      "lines": [
+        "Built to drive GTMs.",
+        "Not just campaigns."
+      ],
+      "text": "250+ brands trust us to run their performance marketing, SEO, creative and retention. Senior specialists. One team. Fully embedded in your growth.",
+      "primary": {
+        "label": "Let’s talk growth",
+        "url": "/contact/"
+      }
+    },
+    "clients": {
+      "title": "Some of the 250+ brands we work with"
+    },
+    "proof": {
+      "title": "Who we are",
+      "lead": "We design and run full-stack digital GTMs: paid, organic, creative and retention, built to compound over time.",
+      "facts": [
+        {
+          "value": 500,
+          "prefix": "₹",
+          "suffix": "Cr+",
+          "text": "in ad spend managed"
+        },
+        {
+          "value": 250,
+          "suffix": "+",
+          "text": "brands served"
+        },
+        {
+          "value": 30,
+          "suffix": "+",
+          "text": "specialists in Mumbai and Vadodara"
+        },
+        {
+          "value": 2,
+          "suffix": "+ years",
+          "text": "is how long clients stay, on average"
+        }
+      ]
+    },
+    "services": {
+      "title": "Seven ways we grow a brand",
+      "text": "Each service is run by specialists, measured against your numbers and joined up with the others.",
+      "runsOn": "Runs on",
+      "explore": "Explore"
+    },
+    "work": {
+      "title": "Sites we build and look after",
+      "text": "Live stores and pages for our clients. Hover a site to scroll through it.",
+      "kinds": {
+        "build": "Designed and built by us",
+        "care": "Maintained and improved by us",
+        "landing": "Admissions landing page"
+      },
+      "visit": "Visit",
+      "show": [
+        "arks",
+        "nirmooha",
+        "arca",
+        "vivinia",
+        "soulful-bhajans",
+        "safari-stitch",
+        "complimento",
+        "coldbrew",
+        "welingkar-hybrid",
+        "embarc"
+      ]
+    },
+    "products": {
+      "title": "Two products we built ourselves",
+      "text": "Run alongside your retainer, or on their own."
+    },
+    "voices": {
+      "title": "What clients say",
+      "of": "of"
+    },
+    "journal": {
+      "title": "From the journal",
+      "all": "All articles",
+      "count": 4
+    },
+    "cta": {
+      "title": "Let’s talk growth.",
+      "text": "A 30-minute call. No decks, no pitches: a direct conversation about where you want to take your brand.",
+      "button": {
+        "label": "Book a strategy call",
+        "url": "/contact/"
+      }
+    },
+    "reel": {
+      "label": "Blackcoffee Media showreel",
+      "src": "/media/showreel.mp4",
+      "poster": "/media/showreel-poster.webp",
+      "soundOn": "Sound on",
+      "soundOff": "Sound off"
+    }
+  },
+  "services": {
+    "seo": {
+      "title": "Performance Marketing Services | Blackcoffee Media",
+      "description": "Performance marketing, social media, SEO and AI search, websites and CRO, content and creative, retention and lifecycle, and affiliate marketing, plus our UGC creator network and Pulse."
+    },
+    "eyebrow": "What we can do for you",
+    "h1": "One team, every lever of growth",
+    "intro": "Full-stack digital GTM execution. Paid, organic, creative and retention, all under one team and all measured against your growth targets.",
+    "pledge": {
+      "title": "Work with a team that’s accountable to your numbers",
+      "text": "We don’t do vendor relationships. Direct access to leadership, transparent reporting, proactive flags and a genuine commitment to your growth, not just the monthly retainer. Full-stack or single channel, we’re built to be inside your GTM, not on the outside looking in.",
+      "stats": [
+        {
+          "value": "2+ years",
+          "label": "Average client tenure"
+        },
+        {
+          "value": "₹500Cr+",
+          "label": "In ad spend managed"
+        },
+        {
+          "value": "100%",
+          "label": "Of the team is Meta and Google Ads certified"
+        }
+      ]
+    },
+    "cta": {
+      "title": "Not sure where to start?",
+      "text": "Tell us the number you need to move. We will tell you which lever to pull first."
+    }
+  },
+  "work": {
+    "seo": {
+      "title": "Our Work and Case Studies | Blackcoffee Media",
+      "description": "Case studies with published results: ROAS, applications, search visibility and revenue growth for D2C, education and mobility brands."
+    },
+    "eyebrow": "Work",
+    "h1": "Case studies, with the numbers",
+    "intro": "Every figure here comes from a published Blackcoffee Media case study. Filter by the service behind it.",
+    "all": "All work",
+    "cta": {
+      "title": "Want a result worth writing up?",
+      "text": "Bring us the target. We will be honest about what it takes."
+    }
+  },
+  "about": {
+    "seo": {
+      "title": "About Blackcoffee Media | Performance Marketing Agency India",
+      "description": "Founded in 2020, Blackcoffee Media is a team of 30+ specialists managing ₹500Cr+ in ad spend for 250+ brands, from Mumbai and Vadodara."
+    },
+    "eyebrow": "Why Blackcoffee Media",
+    "h1": "We built the agency we wanted to work at",
+    "intro": "Blackcoffee was built on one belief: performance and culture aren’t a trade-off. Clarity, accountability and respect for the craft are non-negotiable here.",
+    "story": {
+      "title": "Who we are",
+      "paragraphs": [
+        "Blackcoffee was built by two founders who’d seen every kind of agency and wanted something different. A place where sharp people do their best work without the usual politics and posturing.",
+        "30+ specialists across India. ₹500Cr+ in annual ad spend. 250+ brands. Clients stay for 2+ years because we move their numbers. The team stays because the work is worth doing."
+      ],
+      "image": "2026/07/about_agency.webp",
+      "imageAlt": "A brass signpost pointing to strategy, execution and impact"
+    },
+    "principlesTitle": "How we work with clients",
+    "principles": [
+      {
+        "title": "P&L first, always",
+        "text": "Every campaign decision is tied to your P&L. If it doesn’t move revenue or LTV, we reconsider it."
+      },
+      {
+        "title": "Full visibility, no black boxes",
+        "text": "48-hour creative cycles. Same week test launches. Real-time optimisation. We move at the speed the market demands."
+      },
+      {
+        "title": "Speed and precision",
+        "text": "We operate in 48-hour creative cycles with same-week test launches and real-time tweaks."
+      },
+      {
+        "title": "Challenging assumptions",
+        "text": "We’ll flag strategy gaps and recalibrate expectations early to ensure long-term growth."
+      },
+      {
+        "title": "Selective partnerships",
+        "text": "We only partner with brands ready for scale, prioritising unit economics over vendor-client dynamics."
+      },
+      {
+        "title": "AI-augmented, human-led",
+        "text": "Internal AI tools handle the data grunt work: analysis, reporting, pattern detection. So our team spends 100% of its time on strategy."
+      }
+    ],
+    "stayTitle": "Why clients stay",
+    "stay": [
+      "We deliver on the numbers",
+      "We call it early, not after the fact",
+      "We’re embedded in your business, not reporting to it",
+      "We ship in days, not decks"
+    ],
+    "leadership": {
+      "title": "The leadership team",
+      "text": "The people running your accounts have run them before. No training wheels, no juniors left unsupervised.",
+      "all": "Meet the whole team"
+    },
+    "cta": {
+      "title": "Let’s talk growth.",
+      "text": "If we are the right team for your brand, we move fast. If we’re not, we’ll say so."
+    },
+    "operateTitle": "How we actually operate",
+    "operate": [
+      {
+        "title": "Leadership is accessible",
+        "text": "There’s no “schedule time with my EA” culture here. You have a question, you ask. You have an idea, you call them or your account team. The founders and leadership team are truly accessible here."
+      },
+      {
+        "title": "Vetted partnerships",
+        "text": "We only work with clients who respect our expertise and value a true partnership over a vendor transaction."
+      },
+      {
+        "title": "Support is real here",
+        "text": "Stuck on an investor strategy? Text Sid. Need a second opinion on creative direction? Call Kirtan. They’re in the work with you, not above it."
+      },
+      {
+        "title": "Good work gets recognised",
+        "text": "When you create measurable impact, it reflects in how you’re trusted, challenged, valued and compensated in the company."
+      },
+      {
+        "title": "We optimise for outcomes, not hours",
+        "text": "You’re measured by the work you produce and the results you drive. Some weeks are intense. Other weeks are lighter."
+      }
+    ],
+    "getTitle": "What you’ll actually get here",
+    "get": [
+      {
+        "title": "Direct founder mentorship",
+        "text": "Access the playbooks and strategy sessions of founders who’ve scaled global brands."
+      },
+      {
+        "title": "Skill-based career growth",
+        "text": "Advance through performance and ability, not arbitrary timelines or years of tenure."
+      },
+      {
+        "title": "Genuine support system",
+        "text": "Direct leadership help when you’re stuck and shared celebration when you win."
+      },
+      {
+        "title": "High-trust partnerships",
+        "text": "Work with strategic clients who respect our expertise and value long-term growth."
+      }
+    ]
+  },
+  "team": {
+    "seo": {
+      "title": "Our Team | Blackcoffee Media",
+      "description": "Meet the founders, media strategists, designers, SEO and content specialists behind Blackcoffee Media."
+    },
+    "eyebrow": "Team",
+    "h1": "Meet the team",
+    "intro": "Senior specialists. One team. Fully embedded in your growth.",
+    "leadershipTitle": "Founders",
+    "membersTitle": "The people on your account",
+    "cta": {
+      "title": "Want to sit at this table?",
+      "text": "See what it is like to work here and which roles are open.",
+      "button": {
+        "label": "Explore careers",
+        "url": "/careers/"
+      }
+    },
+    "filterLabel": "Show",
+    "groups": {
+      "all": "Everyone",
+      "media": "Media",
+      "seo": "SEO and AEO",
+      "content": "Content and social",
+      "design": "Design",
+      "web": "Web",
+      "people": "Leadership and people"
+    }
+  },
+  "blog": {
+    "seo": {
+      "title": "Blog: Performance Marketing Insights | Blackcoffee Media",
+      "description": "Articles and case studies on performance marketing, SEO, social and D2C growth from the Blackcoffee Media team."
+    },
+    "eyebrow": "NowBrewing",
+    "h1": "The Blackcoffee journal",
+    "intro": "What we are testing, learning and seeing across D2C marketing.",
+    "all": "Everything",
+    "related": "Keep reading",
+    "relatedServices": "Related services",
+    "minutes": "min read",
+    "updated": "Updated",
+    "published": "Published",
+    "cta": {
+      "title": "Rather talk it through?",
+      "text": "Bring the question to a 30-minute call."
+    },
+    "featured": "Latest",
+    "back": "All articles"
+  },
+  "contact": {
+    "seo": {
+      "title": "Contact Blackcoffee Media | Mumbai and Vadodara",
+      "description": "Set up a 30-minute call with Blackcoffee Media. Email brew@blackcoffee.media, call +91 99207 13935 or visit us in Mumbai and Vadodara."
+    },
+    "eyebrow": "Contact",
+    "h1": "Let’s brew.",
+    "intro": "Fill in the form and we’ll set up a 30-minute call. No decks, no pitches: just a direct conversation about where you want to take your brand and whether we’re the right team to get you there. If we are, we move fast. If we’re not, we’ll say so.",
+    "formTitle": "Get in touch",
+    "officesTitle": "Where to find us",
+    "form": {
+      "name": "Name",
+      "email": "Work email",
+      "company": "Company name",
+      "help": "How can we help you?",
+      "helpOptions": [
+        "Performance Marketing",
+        "Social Media Management",
+        "SEO / AEO / GEO",
+        "Website Development & CRO",
+        "AI Creatives",
+        "Affiliate Marketing",
+        "Retention and Lifecycle",
+        "Marketing Analytics",
+        "UGC Videos",
+        "Graphic Design & Video Editing"
+      ],
+      "phone": "Phone number",
+      "status": "Business status",
+      "statusOptions": [
+        "Business is currently active",
+        "Business is in pre-launch"
+      ],
+      "notes": "Anything you’d like us to know?",
+      "consent": "I agree to the",
+      "terms": "Terms & Conditions",
+      "and": "and",
+      "privacy": "Privacy Policy",
+      "submit": "Let’s talk growth",
+      "choose": "Select one",
+      "website": "Website URL"
+    },
+    "notice": "This prototype does not send messages yet. Please email us instead:",
+    "direct": "Or reach us directly",
+    "map": "Open in Maps"
+  },
+  "careers": {
+    "seo": {
+      "title": "Careers | Blackcoffee Media",
+      "description": "What it is like to work at Blackcoffee Media: how we operate, who thrives here and what you will get."
+    },
+    "eyebrow": "Careers",
+    "h1": "Do real work. Build real skills.",
+    "button": {
+      "label": "View open positions",
+      "url": "/brew-with-us/"
+    },
+    "sections": [
+      {
+        "title": "How we actually operate",
+        "layout": "grid",
+        "items": [
+          {
+            "title": "No EA gatekeeping",
+            "text": "There’s no “schedule time with my EA” culture here. You have a question, you ask. You have an idea, you call them or your account team."
+          },
+          {
+            "title": "We’re selective about who we work with",
+            "text": "We take on clients who respect expertise, understand that performance takes time, and want a real partner, not just a vendor they can blame."
+          },
+          {
+            "title": "Support is real here",
+            "text": "Stuck on an investor strategy? Text Sid. Need a second opinion on creative direction? Call Kirtan. They’re in the work with you, not above it."
+          },
+          {
+            "title": "Good work gets recognised",
+            "text": "When you create measurable impact, it reflects in how you’re trusted, challenged, valued and compensated in the company."
+          },
+          {
+            "title": "We optimise for outcomes, not hours",
+            "text": "You’re measured by the work you produce and the results you drive. Some weeks are intense. Other weeks are lighter."
+          }
+        ]
+      },
+      {
+        "title": "What it’s like inside",
+        "layout": "rows",
+        "items": [
+          {
+            "title": "People actually want to be here",
+            "text": "The work is interesting, the people are smart, and you’re building real skills on real accounts with real budgets."
+          },
+          {
+            "title": "Steep learning curve. Worth it.",
+            "text": "You’re doing the actual work from day one: in client calls, building strategies, seeing what works in real time."
+          },
+          {
+            "title": "Feedback is direct but not cruel",
+            "text": "If a campaign isn’t performing, you’ll hear it directly from a person, not a deck. The goal is always to make the work better."
+          },
+          {
+            "title": "We debate ideas, not egos",
+            "text": "The best idea wins, regardless of who said it. Junior team members have challenged strategies in client calls and been right."
+          },
+          {
+            "title": "There’s genuine camaraderie",
+            "text": "We don’t force team bonding or mandatory fun. People here actually like each other, and it shows naturally."
+          }
+        ]
+      },
+      {
+        "title": "Who thrives here",
+        "layout": "grid",
+        "items": [
+          {
+            "title": "You own your work",
+            "text": "You see what needs to be done and you do it. You ask for help when you need it, but you don’t wait around for permission."
+          },
+          {
+            "title": "You want to get better",
+            "text": "You’re curious about why campaigns work. You ask questions. You study what’s working in the industry."
+          },
+          {
+            "title": "You value directness",
+            "text": "Feedback here is clear. If you appreciate knowing where you stand and what to improve, you’ll thrive here."
+          },
+          {
+            "title": "You’re collaborative, not competitive",
+            "text": "You’re sharing what you learn, helping others debug campaigns, and generous with your knowledge."
+          },
+          {
+            "title": "You care about the work",
+            "text": "You take ownership. You feel good when the numbers move. You’re motivated by doing work that matters."
+          }
+        ]
+      },
+      {
+        "title": "Who probably won’t fit",
+        "layout": "rows",
+        "items": [
+          {
+            "title": "You want a clear 9-to-5",
+            "text": "Most days are structured. Some aren’t. When a campaign is scaling hard or breaking down, you’re expected to be there, not because someone is watching, but because you care."
+          },
+          {
+            "title": "You avoid ownership",
+            "text": "If your instinct when something goes wrong is to point at someone else or turn off your camera, you’ll struggle here."
+          },
+          {
+            "title": "You need everything planned out",
+            "text": "We move fast. Sometimes strategies change mid-campaign. If you need everything mapped out three months in advance, the pace here will frustrate you."
+          }
+        ]
+      },
+      {
+        "title": "What you’ll actually get here",
+        "layout": "grid",
+        "items": [
+          {
+            "title": "Access to playbooks, not just managers",
+            "text": "The founders have built and sold companies, managed millions in ad spend, and they’re always open with their playbooks: in Slack, on calls, over strategy sessions."
+          },
+          {
+            "title": "Career growth tied to skill, not tenure",
+            "text": "Junior team members own six-figure accounts and present directly to C-suite. Your growth is gated by your output, not your tenure."
+          },
+          {
+            "title": "A support system that’s genuine",
+            "text": "When you’re stuck, people help. When you’re overwhelmed, the founders step in. When you’re crushing it, people celebrate with you."
+          },
+          {
+            "title": "Clients who respect the work",
+            "text": "The brands we work with understand performance marketing and trust our expertise. You’re doing strategic work, not constant crisis management."
+          }
+        ]
+      }
+    ],
+    "cta": {
+      "title": "Ready to do real work?",
+      "text": "Pick a role, or write to us if yours is not listed.",
+      "button": {
+        "label": "View open positions",
+        "url": "/brew-with-us/"
+      }
+    }
+  },
+  "jobs": {
+    "seo": {
+      "title": "Brew With Us: Open Roles | Blackcoffee Media",
+      "description": "Current openings at Blackcoffee Media, including remote creative and marketing roles. Apply with your CV and portfolio."
+    },
+    "eyebrow": "Open roles",
+    "h1": "Brew with us",
+    "intro": "Pick a role, tell us about yourself and attach your CV.",
+    "apply": "Apply now",
+    "bring": "You bring",
+    "formTitle": "Apply",
+    "form": {
+      "name": "Full name",
+      "email": "Email address",
+      "phone": "Phone number",
+      "location": "Based in (city / country)",
+      "linkedin": "LinkedIn profile (optional)",
+      "role": "Position applying for",
+      "experience": "Years of experience",
+      "experienceOptions": [
+        "Fresher (0–1 years)",
+        "Junior (1–3 years)",
+        "Mid-level (3–5 years)",
+        "Senior (5–8 years)",
+        "Lead / Expert (8+ years)"
+      ],
+      "about": "Tell us about yourself",
+      "resume": "Resume / CV (PDF, DOC or DOCX, max 5MB)",
+      "portfolio": "Portfolio link (required for design roles)",
+      "submit": "Send application",
+      "choose": "Select one"
+    },
+    "notice": "This prototype does not send applications yet. Please email your CV to:"
+  },
+  "notFound": {
+    "seo": {
+      "title": "Page not found | Blackcoffee Media",
+      "description": "The page you asked for is not here."
+    },
+    "h1": "This cup is empty",
+    "text": "The page you asked for is not here. Try the home page or the services.",
+    "button": {
+      "label": "Back to home",
+      "url": "/"
+    }
+  },
+  "common": {
+    "skip": "Skip to content",
+    "home": "Home",
+    "menu": "Menu",
+    "close": "Close",
+    "newTab": "opens in a new tab",
+    "readCase": "Read the case study",
+    "readArticle": "Read",
+    "explore": "Explore",
+    "faqTitle": "Questions, answered",
+    "processTitle": "How we do it",
+    "capabilitiesTitle": "What we do",
+    "relatedTitle": "Related services",
+    "casesTitle": "Related case studies",
+    "previous": "Previous",
+    "next": "Next",
+    "rights": "All rights reserved.",
+    "placeholderVisual": "Placeholder artwork"
+  }
+}

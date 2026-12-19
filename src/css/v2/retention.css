@@ -1,0 +1,43 @@
+/* Retention & Lifecycle (design v2). Cyan, and the page is a customer's inbox over sixty days. */
+@layer page {
+  .rt-hero { background: var(--svc); padding: calc(var(--header-h) + clamp(2rem, 5vw, 4.5rem)) 0 clamp(3.5rem, 7vw, 6rem); overflow: hidden; }
+  .rt-hero__grid { display: grid; gap: clamp(3rem, 6vw, 4rem); align-items: center; }
+  .rt-hero__copy { display: grid; gap: clamp(1.5rem, 3vw, 2.25rem); justify-items: start; }
+  .rt-hero__title { font-size: clamp(2.9rem, 1.1rem + 5.6vw, 7rem); font-weight: 820; letter-spacing: -0.058em; line-height: 0.9; max-width: 10ch; }
+  .rt-hero__text { font-size: var(--fs-l); max-width: 36rem; color: #00303a; }
+  .rt-hero .pill::before { background: var(--crema); }
+  .rt-hero .textlink { text-decoration-color: #000; }
+  .rt-hero__art { margin: 0; overflow: hidden; border-radius: 50% 50% var(--r-l) var(--r-l) / 38% 38% var(--r-l) var(--r-l); box-shadow: 0 40px 80px -40px rgb(0 50 60 / 0.75); }
+  .rt-hero__art img { width: 100%; }
+  @media (min-width: 62em) {
+    .rt-hero { min-height: min(54rem, 100svh); display: grid; align-items: center; }
+    .rt-hero__grid { grid-template-columns: 1.15fr 0.85fr; }
+  }
+
+  /* ---------- sixty days of messages ---------- */
+  .journey { padding-block: var(--space); overflow: hidden; }
+  .journey__track { position: relative; display: grid; gap: 1.5rem; padding-left: 1.75rem; }
+  .journey__track::before { content: ''; position: absolute; left: 0.35rem; top: 0.5rem; bottom: 0.5rem; width: 2px; background: linear-gradient(var(--svc), rgb(255 255 255 / 0.15)); }
+  .msg { position: relative; display: grid; gap: 0.6rem; }
+  .msg::before { content: ''; position: absolute; left: -1.75rem; top: 0.3rem; width: 0.8rem; height: 0.8rem; border-radius: 50%; background: var(--svc); box-shadow: 0 0 0 4px var(--espresso); }
+  .msg__when { font-weight: 760; color: var(--svc); letter-spacing: -0.01em; }
+  .msg__body { display: grid; gap: 0.35rem; padding: 1rem 1.1rem 1.1rem; border-radius: 1.1rem; max-width: 22rem; color: #111; }
+  .msg__via { display: flex; align-items: center; gap: 0.4rem; font-size: 0.75rem; font-weight: 700; color: #555; }
+  .msg__via i { width: 1rem; height: 1rem; border-radius: 0.3rem; background: #34C759; }
+  .msg h3 { font-size: var(--fs-l); font-weight: 760; letter-spacing: -0.02em; }
+  .msg p { font-size: var(--fs-m); line-height: 1.45; }
+  .msg--whatsapp .msg__body { background: #D9FDD3; border-top-left-radius: 0.25rem; }
+  .msg--email .msg__body { background: #fff; border-top: 5px solid #EA4335; }
+  .msg--sms .msg__body { background: #E9E9EB; border-bottom-left-radius: 0.25rem; }
+  @media (min-width: 62em) {
+    .journey__track { grid-template-columns: repeat(6, 1fr); gap: 1rem; padding: 2.25rem 0 0; }
+    .journey__track::before { left: 0; right: 0; top: 0.35rem; bottom: auto; width: auto; height: 2px; background: linear-gradient(90deg, var(--svc), rgb(255 255 255 / 0.15)); }
+    .msg::before { left: 0; top: -2.25rem; }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .msg__body { animation: pop-in linear both; animation-timeline: view(); animation-range: entry 0% entry 60%; }
+    @keyframes pop-in { from { opacity: 0; transform: translateY(1.5rem) scale(0.96); } }
+  }
+
+  .rt-results { padding-block: var(--space) 0; }
+}

@@ -1,0 +1,55 @@
+/* Affiliate Marketing (design v2). Yellow, and the hero is the path money takes. */
+@layer page {
+  .af-hero { background: var(--svc); padding: calc(var(--header-h) + clamp(2rem, 5vw, 4.5rem)) 0 clamp(3.5rem, 7vw, 6rem); overflow: hidden; }
+  .af-hero > .wrap { display: grid; gap: clamp(3rem, 6vw, 4.5rem); }
+  .af-hero__copy { display: grid; gap: clamp(1.5rem, 3vw, 2.25rem); justify-items: start; }
+  .af-hero__title { font-size: clamp(2.9rem, 1.1rem + 5.6vw, 7rem); font-weight: 820; letter-spacing: -0.058em; line-height: 0.9; max-width: 12ch; }
+  .af-hero__text { font-size: var(--fs-l); max-width: 40rem; color: #3a2a00; }
+  .af-hero .pill::before { background: var(--crema); }
+  .af-hero .textlink { text-decoration-color: #000; }
+  @media (min-width: 62em) {
+    .af-hero > .wrap { grid-template-columns: 1fr 1fr; align-items: center; }
+    .af-hero { min-height: min(52rem, 100svh); display: grid; align-items: center; }
+  }
+
+  /* the path: partners feed a line of steps, and a coin runs to the payout */
+  .path { position: relative; margin: 0; display: grid; gap: 1.25rem; }
+  .path__from { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+  .path__from li { padding: 0.5rem 0.95rem; border-radius: 99rem; background: #000; color: var(--svc); font-weight: 700; font-size: var(--fs-s); }
+  .path__steps { position: relative; display: grid; gap: 0.5rem; }
+  .path__steps li { position: relative; display: flex; align-items: center; min-height: 3.75rem; padding: 0 1.25rem; border-radius: var(--r-m); background: rgb(255 255 255 / 0.55); font-size: var(--fs-l); font-weight: 760; letter-spacing: -0.02em; }
+  .path__steps li.is-paid { background: #000; color: var(--svc); }
+  .path__coin { position: absolute; right: 1rem; top: 0; display: grid; place-items: center; width: 2.5rem; height: 2.5rem; border-radius: 50%; background: #000; color: var(--svc); font-weight: 800; box-shadow: 0 0 0 4px var(--svc); }
+  @media (prefers-reduced-motion: no-preference) {
+    .js .path__coin { animation: coin 5s var(--ease-io) infinite; }
+    @keyframes coin { 0% { top: 0; opacity: 0; } 8% { opacity: 1; } 85% { top: calc(100% - 3.1rem); opacity: 1; } 100% { top: calc(100% - 3.1rem); opacity: 0; } }
+  }
+  .path__coin { top: calc(100% - 3.1rem); }
+
+  /* ---------- a programme we run ---------- */
+  .af-client { padding-block: var(--space); }
+  .af-client__grid { display: grid; gap: 3rem clamp(3rem, 6vw, 6rem); align-items: center; }
+  .af-client__copy { display: grid; gap: 1rem; justify-items: start; }
+  .af-client__copy > p { color: var(--on-dark-2); font-size: var(--fs-l); max-width: 32rem; }
+  .af-client__name { font-size: var(--fs-2xl) !important; font-weight: 800; letter-spacing: -0.045em; line-height: 1; color: var(--svc) !important; }
+  .af-client .textlink { text-decoration-color: var(--svc); }
+  .af-client .textlink .icon { display: inline-block; vertical-align: -0.12em; }
+  .af-client__site { text-decoration: none; }
+  @media (min-width: 62em) { .af-client__grid { grid-template-columns: 0.9fr 1.1fr; } }
+
+  /* ---------- what we measure ---------- */
+  .ledger { padding-block: var(--space) 0; }
+  .ledger__scroll { overflow-x: auto; border-radius: var(--r-m); background: var(--milk); }
+  .ledger table { width: 100%; border-collapse: collapse; }
+  .ledger th, .ledger td { padding: 1.1rem 1.25rem; text-align: left; vertical-align: baseline; border-bottom: 1px solid var(--line); }
+  .ledger thead th { font-size: var(--fs-s); font-weight: 700; color: var(--ink-2); background: var(--svc); }
+  .ledger tbody th { font-weight: 720; font-size: var(--fs-l); letter-spacing: -0.02em; width: 38%; }
+  .ledger tbody td { color: var(--ink-2); }
+  .ledger tbody tr:last-child > * { border-bottom: 0; }
+  @media (max-width: 40em) {
+    .ledger thead { display: none; }
+    .ledger tr { display: grid; gap: 0.35rem; padding: 1.1rem 1.25rem; border-bottom: 1px solid var(--line); }
+    .ledger tbody tr:last-child { border-bottom: 0; }
+    .ledger tbody th, .ledger tbody td { padding: 0; border: 0; width: auto; line-height: 1.3; }
+  }
+}

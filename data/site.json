@@ -1,0 +1,77 @@
+{
+  "name": "Blackcoffee Media",
+  "legalName": "Blackcoffee Media LLP",
+  "origin": "https://blackcoffee.media",
+  "tagline": "Performance marketing agency for D2C brands",
+  "description": "Blackcoffee Media is a performance marketing agency for D2C brands, running paid media, SEO, AEO and GEO, creative, websites and retention from Mumbai and Vadodara.",
+  "logo": "2026/07/Main-Logo-2-BCM-Dark-BG.png",
+  "icon": "2026/08/cropped-ChatGPT-Image-Aug-8-2026-01_40_50-PM-270x270.png",
+  "showreel": "2026/08/BCM-2.0.mp4",
+  "email": "brew@blackcoffee.media",
+  "phone": "+91 99207 13935",
+  "phoneHref": "tel:+919920713935",
+  "foundingYear": 2020,
+  "newsletter": {
+    "title": "Get the BCM NowBrewing",
+    "label": "Work email",
+    "button": "Subscribe"
+  },
+  "social": [
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/company/blackcoffee-media/"
+    },
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/blackcoffee_media/"
+    },
+    {
+      "name": "Facebook",
+      "url": "https://www.facebook.com/blackcoffee.media.agency/"
+    }
+  ],
+  "offices": [
+    {
+      "city": "Mumbai",
+      "label": "Mumbai",
+      "street": "WeWork Vaswani Chambers, Dr Annie Besant Rd, Worli",
+      "region": "Maharashtra",
+      "postalCode": "400030",
+      "gst": "27AAWFB6934C1Z6"
+    },
+    {
+      "city": "Vadodara",
+      "label": "Vadodara HQ",
+      "street": "Odyssey Co-working and Office Workspaces near Balaji Hospital, Atma Shraddha Society, Subhanpura",
+      "region": "Gujarat",
+      "postalCode": "390023",
+      "gst": "24AAWFB6934C2ZB"
+    }
+  ],
+  "linkOuts": [
+    {
+      "id": "ugc",
+      "name": "UGC Creator Network",
+      "url": "https://ugc.blackcoffee.media",
+      "short": "Creator-made UGC for brands, shot by a hand-vetted roster.",
+      "text": "1000+ creators on the roster, briefed and paid through one tech portal. We bring the brands and the briefs; creators bring the camera.",
+      "cta": "Visit the creator portal",
+      "brand": "blackcoffee network",
+      "wordmark": "/media/brand/network-mask.png",
+      "screen": "/media/brand/network-site.webp",
+      "theme": "network"
+    },
+    {
+      "id": "pulse",
+      "name": "Pulse",
+      "url": "https://pulse.blackcoffee.media",
+      "short": "Your store and ad accounts, summarised on WhatsApp every morning.",
+      "text": "Pulse reads Shopify, Meta, Google Ads and GA4 overnight, then tells you on WhatsApp what changed and what to fix first.",
+      "cta": "See how Pulse works",
+      "brand": "blackcoffee pulse",
+      "wordmark": "/media/brand/pulse-wordmark.webp",
+      "screen": "/media/brand/pulse-site.webp",
+      "theme": "pulse"
+    }
+  ]
+}

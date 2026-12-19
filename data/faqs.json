@@ -1,0 +1,141 @@
+{
+  "draft": true,
+  "performance-marketing": [
+    {
+      "q": "What does a performance marketing agency do?",
+      "a": "It plans and runs paid campaigns that are judged by measurable outcomes such as revenue, leads and return on ad spend. We cover Meta, Google, LinkedIn, programmatic and CTV, with creative testing and measurement built in."
+    },
+    {
+      "q": "Which platforms do you run ads on?",
+      "a": "Meta, Google, LinkedIn, programmatic networks and connected TV. The mix is chosen from your audience and unit economics, not from habit."
+    },
+    {
+      "q": "Do you handle retention too?",
+      "a": "Yes, as its own service. Retention and lifecycle runs WhatsApp, email and SMS flows on Klaviyo and MoEngage, planned alongside your paid media so offers and timing line up."
+    },
+    {
+      "q": "How will I know what is happening with my budget?",
+      "a": "You get live dashboards and weekly reviews with the people running your spend, and we flag problems early."
+    },
+    {
+      "q": "Is Blackcoffee Media certified?",
+      "a": "Every team member is Meta and Google Ads certified, and the agency has managed more than ₹500Cr in ad spend."
+    }
+  ],
+  "social-media-management": [
+    {
+      "q": "What is included in social media management?",
+      "a": "Strategy, a content calendar, design, copy and video, publishing, community replies and influencer coordination."
+    },
+    {
+      "q": "Which platforms do you manage?",
+      "a": "The ones your buyers use. For most D2C brands that starts with Instagram, then expands where there is a reason to."
+    },
+    {
+      "q": "Do you make the videos too?",
+      "a": "Yes. Reels and short video are produced by our team, with creator footage from our UGC network where it fits."
+    },
+    {
+      "q": "Can organic posts be used as ads?",
+      "a": "Often. Posts that earn saves and shares are passed to the media team to test with paid budget."
+    }
+  ],
+  "seo-aeo-geo": [
+    {
+      "q": "What is the difference between SEO, AEO and GEO?",
+      "a": "SEO improves how pages rank in search engines. AEO shapes content to be given as a direct answer. GEO improves the chance that generative AI tools mention and cite your brand."
+    },
+    {
+      "q": "Can you guarantee a first-page ranking?",
+      "a": "No. Nobody controls search results. We commit to fixing what blocks you, publishing what deserves to rank and reporting honestly on movement."
+    },
+    {
+      "q": "How long does SEO take?",
+      "a": "It depends on the state of the site and the competition. Fixing a technical block can move quickly, as with the Chalo page that ranked within 45 days; authority takes longer."
+    },
+    {
+      "q": "Do you work on existing content?",
+      "a": "Yes. Refreshing and restructuring pages you already have is often the fastest gain."
+    }
+  ],
+  "website-development-maintenance": [
+    {
+      "q": "Which platforms do you build on?",
+      "a": "Shopify, WordPress and headless setups. The choice depends on your catalogue, team and growth plans."
+    },
+    {
+      "q": "What is conversion rate optimisation?",
+      "a": "It is the practice of testing changes to your pages and funnel so that more visitors complete a purchase or enquiry."
+    },
+    {
+      "q": "Do you maintain sites you did not build?",
+      "a": "Usually, after an audit that tells us what we are taking on."
+    },
+    {
+      "q": "Will a redesign hurt my search rankings?",
+      "a": "It can if URLs and content change carelessly. We map every existing URL and redirect only where there is a reason."
+    }
+  ],
+  "affiliate-marketing": [
+    {
+      "q": "How does affiliate marketing work?",
+      "a": "Partners promote your product with a tracked link. When a sale or lead meets the agreed rules, they earn a commission."
+    },
+    {
+      "q": "What does it cost?",
+      "a": "Commissions are paid on approved results. Setup and management fees depend on the size of the programme."
+    },
+    {
+      "q": "How do you prevent poor-quality traffic?",
+      "a": "Partners are screened, orders are validated before payout and rules on bidding and discounting are written into the terms."
+    },
+    {
+      "q": "Is affiliate marketing right for every brand?",
+      "a": "No. It needs enough margin to share and a product partners are willing to recommend. We check that first."
+    }
+  ],
+  "content-creative": [
+    {
+      "q": "What kinds of creative do you produce?",
+      "a": "Ad creative, UGC and video, statics, carousels, stories and reels, plus brand systems and copywriting. Everything is made for the placements it will run in."
+    },
+    {
+      "q": "How fast can you produce?",
+      "a": "We work at performance pace: batches sized for testing, with 48-hour creative cycles once a brand is set up."
+    },
+    {
+      "q": "Are the AI creatives fully automated?",
+      "a": "No. Generative tools produce options; designers direct, correct and approve them."
+    },
+    {
+      "q": "Will the product look accurate?",
+      "a": "Accuracy is checked before delivery. Where a tool cannot render a product faithfully, we use real photography."
+    },
+    {
+      "q": "What do you need from us?",
+      "a": "Clear product photos, brand guidelines and any past creative that performed well."
+    },
+    {
+      "q": "Can AI creatives replace a shoot?",
+      "a": "For many variations, yes. For hero campaigns a real shoot is often still the better choice."
+    }
+  ],
+  "retention-lifecycle": [
+    {
+      "q": "What is retention marketing?",
+      "a": "It is the work of bringing existing customers back to buy again through WhatsApp, email, SMS and CRM, instead of paying to acquire every sale."
+    },
+    {
+      "q": "Which platforms do you build on?",
+      "a": "Klaviyo and MoEngage, with WhatsApp business messaging and your store’s own order data."
+    },
+    {
+      "q": "Do you write and design the messages?",
+      "a": "Yes. Copy, design and flow logic come from the same team, and each flow is tested before and after launch."
+    },
+    {
+      "q": "How does this work with paid media?",
+      "a": "Paid media brings first orders and retention brings repeat ones. We plan both together so offers and timing do not clash."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+node_modules/
+.pages/
+.cache/
+dist/
+reference/
+*.zip
+
+# private or local, never upload (root PDFs are internal; the public Festive Report stays)
+/*.pdf
+.env*
+.vercel/
+.claude/

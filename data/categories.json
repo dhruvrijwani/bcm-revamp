@@ -1,0 +1,22 @@
+[
+  {
+    "slug": "agency",
+    "name": "Agency",
+    "url": "/category/agency/"
+  },
+  {
+    "slug": "blog",
+    "name": "Blog",
+    "url": "/category/blog/"
+  },
+  {
+    "slug": "insights-trends",
+    "name": "Insights & Trends",
+    "url": "/category/insights-trends/"
+  },
+  {
+    "slug": "success-stories",
+    "name": "Success Stories",
+    "url": "/category/success-stories/"
+  }
+]

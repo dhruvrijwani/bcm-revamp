@@ -1,0 +1,41 @@
+/* Services index (design v2). One colour index: each service is a row that floods with its colour. */
+@layer page {
+  .index { padding-bottom: var(--space); }
+  .index__list { border-top: 2px solid var(--ink); }
+  .index__row a { position: relative; display: grid; gap: 0.6rem 2rem; padding: clamp(1.4rem, 3vw, 2.25rem) clamp(0.25rem, 1.5vw, 1.25rem); border-bottom: 2px solid var(--ink); text-decoration: none; isolation: isolate; overflow: hidden; }
+  .index__row a::before { content: ''; position: absolute; inset: 0; z-index: -1; background: var(--c); transform: scaleY(0); transform-origin: bottom; transition: transform 0.5s var(--ease); }
+  .index__row a:hover::before, .index__row a:focus-visible::before { transform: none; }
+  .index__name { display: flex; align-items: center; gap: 0.9rem; font-size: clamp(2rem, 1.2rem + 3.4vw, 4.5rem); font-weight: 820; letter-spacing: -0.055em; line-height: 0.95; }
+  .index__name::before { content: ''; flex: none; width: 0.42em; height: 0.42em; border-radius: 50%; background: var(--c); transition: background-color 0.3s; }
+  .index__row a:hover .index__name::before { background: #000; }
+  .index__short { font-size: var(--fs-l); color: var(--ink-2); max-width: 30rem; }
+  .index__caps { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+  .index__caps span { padding: 0.35rem 0.8rem; border: 1.5px solid currentColor; border-radius: 99rem; font-size: var(--fs-s); font-weight: 600; }
+  .index__tools { display: flex; gap: 0.35rem; }
+  .index__tools .mark { box-sizing: content-box; padding: 0.35rem; border-radius: 0.5rem; background: var(--milk); }
+  .index__go { display: none; }
+  @media (min-width: 62em) {
+    .index__row a { grid-template-columns: 1.25fr 1fr auto; grid-template-rows: auto auto; align-items: center; }
+    .index__name { grid-row: 1 / span 2; }
+    .index__short { grid-column: 2; }
+    .index__caps { grid-column: 2; }
+    .index__tools { grid-column: 3; grid-row: 1; justify-self: end; }
+    .index__go { grid-column: 3; grid-row: 2; justify-self: end; display: grid; place-items: center; width: 3rem; height: 3rem; border-radius: 50%; background: #000; color: var(--crema); transition: transform 0.4s var(--ease); }
+    .index__row a:hover .index__go { transform: rotate(-45deg); }
+  }
+
+  /* ---------- the two products ---------- */
+  .hubprods { padding-bottom: var(--space); }
+  .hubprods .h-l { margin-bottom: 1.5rem; }
+  .hubprods__grid { display: grid; gap: 0.75rem; }
+  .hubprod a { display: grid; gap: 1rem; align-content: space-between; height: 100%; min-height: 13rem; padding: clamp(1.5rem, 3vw, 2.25rem); border-radius: var(--r-l); text-decoration: none; }
+  .hubprod--pulse a { background: #000; color: #e9e9e9; }
+  .hubprod--pulse .pmark { width: 10rem; }
+  .hubprod--network a { background: #FFF1E2; color: var(--ink-2); }
+  .hubprod--network .pmark { width: 13rem; }
+  .hubprod a > span:not(.hubprod__go) { font-size: var(--fs-l); max-width: 26rem; }
+  .hubprod__go { display: inline-flex; align-items: center; gap: 0.4rem; justify-self: start; padding: 0.75rem 1.25rem; border-radius: 99rem; font-weight: 700; }
+  .hubprod--pulse .hubprod__go { background: #fff; color: #000; }
+  .hubprod--network .hubprod__go { background: #FF7A1A; color: #000; }
+  @media (min-width: 48em) { .hubprods__grid { grid-template-columns: 1fr 1fr; } }
+}

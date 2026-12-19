@@ -1,0 +1,250 @@
+[
+  {
+    "slug": "arks",
+    "name": "ARKS",
+    "url": "https://arks.club/",
+    "kind": "build",
+    "also": "care",
+    "sector": "Menswear",
+    "stack": [
+      "shopify"
+    ],
+    "shot": {
+      "src": "/media/work/arks.webp",
+      "w": 760,
+      "h": 1689
+    }
+  },
+  {
+    "slug": "arca",
+    "name": "Arca AI",
+    "url": "https://www.arcaai.com/",
+    "kind": "build",
+    "sector": "Healthcare AI",
+    "stack": [
+      "nextdotjs",
+      "react"
+    ],
+    "shot": {
+      "src": "/media/work/arca.webp",
+      "w": 760,
+      "h": 1689
+    }
+  },
+  {
+    "slug": "coldbrew",
+    "name": "Coldbrew Studio",
+    "url": "https://coldbrew-dhruv.vercel.app/",
+    "kind": "build",
+    "sector": "Creative studio",
+    "stack": [
+      "react",
+      "vite",
+      "vercel"
+    ],
+    "shot": {
+      "src": "/media/work/coldbrew.webp",
+      "w": 760,
+      "h": 475
+    }
+  },
+  {
+    "slug": "soulful-bhajans",
+    "name": "Soulful Bhajans",
+    "url": "https://www.soulfulbhajans.com/",
+    "kind": "build",
+    "sector": "Music",
+    "stack": [
+      "wordpress",
+      "elementor"
+    ],
+    "shot": {
+      "src": "/media/work/soulful-bhajans.webp",
+      "w": 760,
+      "h": 1689
+    }
+  },
+  {
+    "slug": "extenteam",
+    "name": "Extenteam",
+    "url": "https://extenteam.com/",
+    "kind": "build",
+    "sector": "Staffing",
+    "needsShot": true,
+    "stack": []
+  },
+  {
+    "slug": "nirmooha",
+    "name": "Nirmooha",
+    "url": "https://www.nirmooha.in/",
+    "kind": "care",
+    "sector": "Fashion",
+    "stack": [
+      "shopify"
+    ],
+    "shot": {
+      "src": "/media/work/nirmooha.webp",
+      "w": 760,
+      "h": 1689
+    }
+  },
+  {
+    "slug": "vivinia",
+    "name": "Vivinia by Vidhi Mehra",
+    "url": "https://viviniabyvidhimehra.com/",
+    "kind": "care",
+    "sector": "Fashion",
+    "stack": [
+      "shopify"
+    ],
+    "shot": {
+      "src": "/media/work/vivinia.webp",
+      "w": 760,
+      "h": 1689
+    }
+  },
+  {
+    "slug": "complimento",
+    "name": "Complimento",
+    "url": "https://complimento.in/",
+    "kind": "care",
+    "sector": "D2C",
+    "stack": [
+      "shopify"
+    ],
+    "shot": {
+      "src": "/media/work/complimento.webp",
+      "w": 760,
+      "h": 1689
+    }
+  },
+  {
+    "slug": "safari-stitch",
+    "name": "The Safari Stitch",
+    "url": "https://thesafaristitch.com/",
+    "kind": "care",
+    "sector": "Fashion",
+    "stack": [
+      "shopify"
+    ],
+    "shot": {
+      "src": "/media/work/safari-stitch.webp",
+      "w": 760,
+      "h": 1689
+    }
+  },
+  {
+    "slug": "welingkar-hybrid",
+    "name": "Welingkar Hybrid PGDM",
+    "url": "https://www.welingkaronline.org/hybrid-pgdm-program/",
+    "kind": "landing",
+    "sector": "Education",
+    "stack": [],
+    "shot": {
+      "src": "/media/work/welingkar-hybrid.webp",
+      "w": 760,
+      "h": 1689
+    }
+  },
+  {
+    "slug": "welingkar-pgpem",
+    "name": "Welingkar PGPEM",
+    "url": "https://www.welingkar.org/fmb/post-graduate-program-in-entrepreneurship-management/",
+    "kind": "landing",
+    "sector": "Education",
+    "stack": [],
+    "shot": {
+      "src": "/media/work/welingkar-pgpem.webp",
+      "w": 760,
+      "h": 1689
+    }
+  },
+  {
+    "slug": "welingkar-media",
+    "name": "Welingkar Media and Entertainment",
+    "url": "https://www.welingkar.org/mediaandentertainment/",
+    "kind": "landing",
+    "sector": "Education",
+    "stack": [],
+    "shot": {
+      "src": "/media/work/welingkar-media.webp",
+      "w": 760,
+      "h": 1689
+    }
+  },
+  {
+    "slug": "embarc",
+    "name": "Embarc Ivy League webinar",
+    "url": "https://www.embarcadmissions.com/ivy-league-secrets-webinar/",
+    "kind": "landing",
+    "sector": "Education",
+    "stack": [],
+    "shot": {
+      "src": "/media/work/embarc.webp",
+      "w": 760,
+      "h": 1689
+    }
+  },
+  {
+    "slug": "insitu",
+    "name": "Insitu",
+    "url": "https://www.insitu.co.in/",
+    "kind": "build",
+    "sector": "Architecture and interiors",
+    "stack": [
+      "framer",
+      "gsap"
+    ],
+    "shot": {
+      "src": "/media/work/insitu.webp",
+      "w": 760,
+      "h": 2375
+    }
+  },
+  {
+    "slug": "checkinternetplans",
+    "name": "Check Internet Plans",
+    "url": "https://checkinternetplans.com/",
+    "kind": "affiliate",
+    "sector": "Internet plan comparison",
+    "stack": [
+      "wordpress",
+      "elementor"
+    ],
+    "shot": {
+      "src": "/media/work/checkinternetplans.webp",
+      "w": 760,
+      "h": 1689
+    }
+  },
+  {
+    "slug": "zushii",
+    "name": "Zushii",
+    "url": "https://zushii.com/",
+    "kind": "social",
+    "sector": "Heritage streetwear",
+    "stack": [
+      "shopify"
+    ],
+    "shot": {
+      "src": "/media/work/zushii.webp",
+      "w": 760,
+      "h": 1689
+    }
+  },
+  {
+    "slug": "blaksand",
+    "name": "Blak Sand",
+    "url": "https://blaksand.com/",
+    "kind": "social",
+    "sector": "Handcrafted leather shoes",
+    "stack": [
+      "shopify"
+    ],
+    "shot": {
+      "src": "/media/work/blaksand.webp",
+      "w": 760,
+      "h": 1689
+    }
+  }
+]

@@ -1,0 +1,1556 @@
+[
+  {
+    "slug": "performance-marketing",
+    "name": "Performance Marketing",
+    "flagship": true,
+    "draft": [
+      "answer",
+      "capabilities",
+      "process",
+      "showcase"
+    ],
+    "short": "Paid media on Meta, Google and beyond, measured against your P&L.",
+    "seo": {
+      "title": "Performance Marketing Agency for D2C | Blackcoffee",
+      "description": "Full-funnel Meta, Google, LinkedIn, programmatic and CTV campaigns, measured against your P&L by a senior team in Mumbai and Vadodara."
+    },
+    "hero": {
+      "eyebrow": "Flagship service",
+      "h1": "Performance marketing that answers to your P&L",
+      "answer": "Blackcoffee Media is a performance marketing agency for D2C brands. We plan, launch and optimise paid campaigns across Meta, Google, LinkedIn, programmatic and CTV, with creative testing and live measurement built in. Every rupee is judged by revenue and margin, not by clicks."
+    },
+    "capabilities": [
+      {
+        "title": "Paid media",
+        "text": "Full-funnel campaigns across the platforms your buyers actually use.",
+        "items": [
+          "Meta, Google, LinkedIn and programmatic campaigns",
+          "CTV advertising",
+          "Full-funnel media strategy and execution"
+        ]
+      },
+      {
+        "title": "Creative testing",
+        "text": "High-volume ad creative built for performance pace and tied to what the data says.",
+        "items": [
+          "Ad creative, UGC and video",
+          "Statics, carousels, stories and reels",
+          "48-hour creative cycles"
+        ]
+      },
+      {
+        "title": "Measurement",
+        "text": "Live dashboards and weekly reviews with the people running your spend.",
+        "items": [
+          "Live dashboards",
+          "Weekly reviews",
+          "Early flags on strategy gaps"
+        ]
+      }
+    ],
+    "process": {
+      "title": "How a rupee moves through our system",
+      "steps": [
+        {
+          "title": "Diagnose",
+          "text": "We read your unit economics, past account data and funnel before recommending a budget."
+        },
+        {
+          "title": "Architect",
+          "text": "Campaign structure, audiences and measurement are mapped to revenue targets."
+        },
+        {
+          "title": "Launch in the same week",
+          "text": "Test campaigns go live quickly so decisions come from your data."
+        },
+        {
+          "title": "Optimise in real time",
+          "text": "Spend moves toward what earns. Underperformers are cut on spend-to-outcome, not click-through rate alone."
+        },
+        {
+          "title": "Scale what earns",
+          "text": "Budget follows the winners, and the next round of tests starts from what the last one taught."
+        }
+      ]
+    },
+    "results": {
+      "title": "Published results",
+      "items": [
+        {
+          "value": 25,
+          "suffix": "+",
+          "label": "ROAS on direct ticket sales",
+          "case": "cherry-blossom-festival-case-study-25-roas-ticket-sales"
+        },
+        {
+          "value": 7.2,
+          "suffix": "x",
+          "label": "ROAS for a global fashion brand",
+          "case": "zabella-international-case-study"
+        },
+        {
+          "value": 10,
+          "suffix": "x",
+          "label": "applications against the previous all-time high",
+          "case": "how-spjimr-achieved-record-applications-with-data-driven-targeting-and-multi-channel-optimization"
+        },
+        {
+          "value": 70,
+          "suffix": "%",
+          "label": "increase in revenue",
+          "case": "arks-case-study-celebrity-lifestyle-brand-70-percent-growth"
+        }
+      ]
+    },
+    "showcase": {
+      "type": "performance",
+      "sequence": {
+        "title": "From spend to revenue",
+        "intro": "One campaign, five moments. This is the order we read an account in.",
+        "stages": [
+          {
+            "key": "Spend",
+            "title": "Budget with a job",
+            "text": "Each rupee is assigned a role: prospecting, retargeting or retention."
+          },
+          {
+            "key": "Attention",
+            "title": "Creative earns the stop",
+            "text": "Many angles are tested at once, so the winner is found rather than guessed."
+          },
+          {
+            "key": "Intent",
+            "title": "Clicks that mean something",
+            "text": "We judge traffic by what it does on site: views, carts and checkouts."
+          },
+          {
+            "key": "Customer",
+            "title": "The first order",
+            "text": "Acquisition cost is held against margin and expected lifetime value."
+          },
+          {
+            "key": "Revenue",
+            "title": "The number that counts",
+            "text": "Revenue is read against margin, and repeat buyers are handed to retention so one sale can become several."
+          }
+        ]
+      },
+      "creatives": {
+        "title": "The ad wall",
+        "intro": "Statics, carousels and offers built to be tested, not admired.",
+        "items": [
+          {
+            "media": "2026/07/Container-4.png",
+            "alt": "Social ad creatives for EZRA, ARKS and Nirmooha shown as feed posts",
+            "caption": "Feed ads: EZRA, ARKS, Nirmooha"
+          },
+          {
+            "media": "2026/08/image_1024.png",
+            "alt": "Blackcoffee ad creative reading Ads that actually work, with WhatsApp, Google Ads, Meta and Pinterest tiles",
+            "caption": "Channel creative"
+          },
+          {
+            "placeholder": "Ad creative: fashion launch static",
+            "format": "4:5"
+          },
+          {
+            "media": "2026/07/Container-5.png",
+            "alt": "WhatsApp cart recovery message with a discount code shown on a phone",
+            "caption": "WhatsApp cart recovery"
+          },
+          {
+            "placeholder": "Ad creative: offer carousel",
+            "format": "1:1"
+          },
+          {
+            "placeholder": "Ad creative: creator video",
+            "format": "9:16"
+          }
+        ]
+      },
+      "channels": {
+        "title": "Two engines, different jobs",
+        "intro": "Meta creates demand. Google captures it. We budget for both as one system.",
+        "items": [
+          {
+            "name": "Meta",
+            "role": "Creates demand",
+            "lines": [
+              "Advantage+ and manual prospecting",
+              "Creative-led audience testing",
+              "Catalogue and dynamic retargeting",
+              "Click-to-WhatsApp journeys"
+            ]
+          },
+          {
+            "name": "Google",
+            "role": "Captures demand",
+            "lines": [
+              "Search for high-intent queries",
+              "Shopping and Performance Max",
+              "YouTube for reach and consideration",
+              "Brand defence"
+            ]
+          }
+        ]
+      }
+    },
+    "cases": [
+      "cherry-blossom-festival-case-study-25-roas-ticket-sales",
+      "zabella-international-case-study",
+      "khs-case-study"
+    ],
+    "related": [
+      "content-creative",
+      "retention-lifecycle",
+      "website-development-maintenance"
+    ],
+    "cta": {
+      "title": "Put your ad spend to work",
+      "text": "Bring your numbers. We will tell you honestly whether we are the right team to move them."
+    },
+    "color": "#FF5A1F",
+    "tools": [
+      "meta",
+      "googleads",
+      "linkedin",
+      "youtube",
+      "googleanalytics",
+      "googletagmanager"
+    ],
+    "page": {
+      "heroCta": "Let’s talk growth",
+      "heroSecondary": "See the results",
+      "heroMedia": "2026/07/Container-1.png",
+      "heroAlt": "Meta and Google Ads app tiles under the line Ads that actually work",
+      "tickerLabel": "Published results",
+      "clientsTitle": "Brands that trust us to drive growth",
+      "clientsText": "The same list as the home page. Add a logo once and it shows in both places.",
+      "channelsAlso": "Also on",
+      "channelsMore": [
+        "LinkedIn",
+        "YouTube",
+        "Programmatic",
+        "CTV"
+      ],
+      "resultsTitle": "Results we have published",
+      "resultsText": "Every number links to the case study behind it.",
+      "workTitle": "Inside the accounts",
+      "workText": "Campaign creative and the dashboards we review with you every week.",
+      "work": [
+        {
+          "media": "2026/07/Container-4.png",
+          "alt": "Feed ad creatives for EZRA, ARKS and Nirmooha",
+          "caption": "Feed ads for EZRA, ARKS and Nirmooha"
+        },
+        {
+          "media": "2026/08/image_1024.png",
+          "alt": "Blackcoffee ad creative reading Ads that actually work",
+          "caption": "Channel creative"
+        },
+        {
+          "placeholder": "Campaign creative from a live account",
+          "ar": "4/5"
+        },
+        {
+          "placeholder": "Weekly dashboard screenshot, numbers blurred if needed",
+          "ar": "16/10",
+          "wide": true
+        },
+        {
+          "placeholder": "Video ad from a live account",
+          "ar": "9/16"
+        }
+      ],
+      "pending": [
+        "ROAS by account",
+        "Spend managed this year",
+        "Cost per acquisition change",
+        "Accounts live right now"
+      ],
+      "pendingTitle": "Numbers to add",
+      "pendingText": "Space for the figures you choose to show. Nothing here is filled in until you send it."
+    }
+  },
+  {
+    "slug": "social-media-management",
+    "name": "Social Media Management",
+    "draft": [
+      "answer",
+      "capabilities",
+      "process",
+      "showcase"
+    ],
+    "short": "Strategy, content and community that build an owned audience.",
+    "seo": {
+      "title": "Social Media Management Agency | Blackcoffee",
+      "description": "Social strategy, content calendars, reels, community management and influencer operations for D2C brands, from Blackcoffee Media in Mumbai and Vadodara."
+    },
+    "hero": {
+      "eyebrow": "Social and content",
+      "h1": "Social media that builds an audience you own",
+      "answer": "Blackcoffee Media manages your always-on social presence: strategy, content calendars, design, reels, community replies and influencer operations. The aim is an audience that knows your brand and returns without being paid for every visit. One team plans, produces and publishes, and reports on what the audience actually did."
+    },
+    "capabilities": [
+      {
+        "title": "Strategy and calendars",
+        "text": "A clear point of view, planned a month ahead and flexible for moments.",
+        "items": [
+          "Social strategy and content calendars",
+          "Festive and launch planning",
+          "Platform-by-platform formats"
+        ]
+      },
+      {
+        "title": "Content and creative",
+        "text": "Design, copy and video produced for the feed rather than adapted to it.",
+        "items": [
+          "Ad creative, UGC and video",
+          "Brand systems and copywriting",
+          "Statics, carousels, stories and reels"
+        ]
+      },
+      {
+        "title": "Community and influencers",
+        "text": "Conversations answered and the right voices brought in.",
+        "items": [
+          "Community management",
+          "Influencer operations",
+          "Feedback passed back to product and ads"
+        ]
+      }
+    ],
+    "process": {
+      "title": "A month in the studio",
+      "steps": [
+        {
+          "title": "Listen",
+          "text": "Audience questions, comments and competitor feeds set the themes."
+        },
+        {
+          "title": "Plan",
+          "text": "A calendar balances brand story, product and culture."
+        },
+        {
+          "title": "Produce",
+          "text": "Designers, writers and editors build in batches."
+        },
+        {
+          "title": "Publish and reply",
+          "text": "Posts go out on schedule and the community hears back."
+        },
+        {
+          "title": "Learn",
+          "text": "Saves, shares and profile actions shape the next calendar, and winners move into paid."
+        }
+      ]
+    },
+    "results": {
+      "title": "What we report on",
+      "items": [
+        {
+          "value": 30,
+          "suffix": "%",
+          "label": "increase in engagement for ARKS",
+          "case": "arks-case-study-celebrity-lifestyle-brand-70-percent-growth"
+        },
+        {
+          "placeholder": "Follower growth",
+          "label": "audience growth over a named period"
+        },
+        {
+          "placeholder": "Average reel reach",
+          "label": "reach per reel"
+        },
+        {
+          "placeholder": "Response time",
+          "label": "community reply time"
+        }
+      ]
+    },
+    "showcase": {
+      "type": "social",
+      "feed": {
+        "title": "Planned as one feed",
+        "intro": "How a feed reads when it is planned as one piece.",
+        "phones": [
+          {
+            "handle": "arks",
+            "media": "2026/07/Container-4.png",
+            "crop": "418,320,380,428",
+            "alt": "ARKS birthday sale creative"
+          },
+          {
+            "handle": "ezra",
+            "media": "2026/07/Container-4.png",
+            "crop": "100,372,274,343",
+            "alt": "EZRA creative featuring an ivory outfit"
+          },
+          {
+            "handle": "nirmooha",
+            "media": "2026/07/Container-4.png",
+            "crop": "834,372,274,343",
+            "alt": "Nirmooha creative featuring a red lehenga"
+          }
+        ]
+      },
+      "calendar": {
+        "title": "The month, at a glance",
+        "intro": "A sample rhythm. Your calendar is built around your launches.",
+        "weekdays": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri",
+          "Sat",
+          "Sun"
+        ],
+        "formats": {
+          "R": "Reel",
+          "C": "Carousel",
+          "S": "Story",
+          "P": "Static",
+          "L": "Live"
+        },
+        "plan": "R.C.S..P.R.C...S.R.P.L.C.R.S.."
+      },
+      "reels": {
+        "title": "Hover to play",
+        "intro": "Short video formats we produce. Real reels replace these frames.",
+        "items": [
+          {
+            "placeholder": "Reel: product in use",
+            "label": "Product in use"
+          },
+          {
+            "placeholder": "Reel: founder story",
+            "label": "Founder story"
+          },
+          {
+            "placeholder": "Reel: unboxing",
+            "label": "Unboxing"
+          },
+          {
+            "placeholder": "Reel: festive drop",
+            "label": "Festive drop"
+          }
+        ]
+      }
+    },
+    "cases": [
+      "arks-case-study-celebrity-lifestyle-brand-70-percent-growth",
+      "a-coffee-called-folks-case-study-3-roas-d2c-growth",
+      "amama-case-study"
+    ],
+    "related": [
+      "content-creative",
+      "performance-marketing",
+      "retention-lifecycle"
+    ],
+    "cta": {
+      "title": "Give your brand a feed worth following",
+      "text": "Tell us what your brand sounds like. We will show you how we would keep it speaking."
+    },
+    "color": "#FF4D94",
+    "tools": [
+      "instagram",
+      "facebook",
+      "youtube",
+      "linkedin",
+      "pinterest",
+      "threads"
+    ],
+    "page": {
+      "heroCta": "Let’s talk growth",
+      "heroSecondary": "See the accounts",
+      "accountsTitle": "Accounts we run",
+      "accountsText": "Six brands whose feeds we plan, make and manage. The posts below are spaces for the work you choose to feature.",
+      "follow": "Open on Instagram",
+      "postSlot": "Post to feature",
+      "accounts": [
+        {
+          "name": "Zushii",
+          "handle": "zushiiofficial",
+          "sector": "Heritage streetwear",
+          "cover": "zushii"
+        },
+        {
+          "name": "ARKS",
+          "handle": "arks",
+          "sector": "Menswear and lifestyle",
+          "cover": "arks"
+        },
+        {
+          "name": "Complimento",
+          "handle": "complimentostore",
+          "sector": "Handmade jewellery",
+          "cover": "complimento"
+        },
+        {
+          "name": "Insitu",
+          "handle": "insitu.co.in",
+          "sector": "Architecture and interiors",
+          "cover": "insitu"
+        },
+        {
+          "name": "Blak Sand",
+          "handle": "blaksandofficial",
+          "sector": "Handcrafted leather shoes",
+          "cover": "blaksand"
+        },
+        {
+          "name": "Skylish",
+          "handle": "",
+          "sector": ""
+        }
+      ],
+      "calendarMedia": "2026/07/service-11.webp.png",
+      "calendarAlt": "A content calendar and campaign plan open on two screens"
+    }
+  },
+  {
+    "slug": "seo-aeo-geo",
+    "name": "SEO, AEO & GEO",
+    "draft": [
+      "answer",
+      "capabilities",
+      "process",
+      "showcase"
+    ],
+    "short": "Be found in search results and in AI answers.",
+    "seo": {
+      "title": "SEO, AEO and GEO Agency in India | Blackcoffee",
+      "description": "Technical SEO, content, schema and generative engine optimisation so buyers find your brand in Google and in AI answers. Mumbai and Vadodara."
+    },
+    "hero": {
+      "eyebrow": "Search and LLM visibility",
+      "h1": "Get found by search engines and answer engines",
+      "answer": "SEO earns rankings in Google. AEO makes your pages the direct answer to a question. GEO helps AI assistants cite your brand. Blackcoffee Media does all three together: technical fixes, content built around real questions, structured data and authority, so buyers find you wherever they ask."
+    },
+    "capabilities": [
+      {
+        "title": "Technical SEO",
+        "text": "Crawling, indexing, speed and structure, fixed first.",
+        "items": [
+          "Audits and indexation fixes",
+          "Schema and structured data",
+          "Site architecture and internal links"
+        ]
+      },
+      {
+        "title": "Content",
+        "text": "Pages that answer the question before they sell.",
+        "items": [
+          "Keyword and question research",
+          "Answer-first pages and FAQs",
+          "Refreshes of existing content"
+        ]
+      },
+      {
+        "title": "GEO and LLM visibility",
+        "text": "Optimisation for the AI answer engines that are reshaping how buyers find brands.",
+        "items": [
+          "GEO and LLM optimisation",
+          "Entity and citation building",
+          "Monitoring of AI answers"
+        ]
+      }
+    ],
+    "process": {
+      "title": "From invisible to cited",
+      "steps": [
+        {
+          "title": "Crawl",
+          "text": "Find what search engines cannot reach or understand."
+        },
+        {
+          "title": "Map questions",
+          "text": "Group what buyers ask into pages that deserve to exist."
+        },
+        {
+          "title": "Write and mark up",
+          "text": "Answer first, then depth, with structured data."
+        },
+        {
+          "title": "Earn authority",
+          "text": "Build the mentions and links that make you citable."
+        },
+        {
+          "title": "Track both",
+          "text": "Watch rankings, AI answers and the business they bring."
+        }
+      ]
+    },
+    "results": {
+      "title": "Chalo, Mumbai Darshan Bus page",
+      "items": [
+        {
+          "value": 45,
+          "suffix": "",
+          "label": "days from blocked page to ranking",
+          "case": "chalo-seo-case-study-blocked-page-ranked-45-days"
+        },
+        {
+          "value": 100,
+          "suffix": "+",
+          "label": "keywords ranking on Google",
+          "case": "chalo-seo-case-study-blocked-page-ranked-45-days"
+        },
+        {
+          "value": 10,
+          "suffix": "x",
+          "label": "growth in monthly sales",
+          "case": "chalo-seo-case-study-blocked-page-ranked-45-days"
+        },
+        {
+          "value": 100,
+          "suffix": "%",
+          "label": "increase in bookings",
+          "case": "chalo-seo-case-study-blocked-page-ranked-45-days"
+        }
+      ]
+    },
+    "showcase": {
+      "type": "seo",
+      "query": {
+        "title": "A question goes in. Your brand comes out.",
+        "intro": "An illustration of the path from a search query to an AI answer.",
+        "text": "best way to see mumbai in one day",
+        "sources": [
+          "Your service page",
+          "Reviews",
+          "Structured data",
+          "Press and mentions"
+        ],
+        "answer": "One practical option is a full-day sightseeing bus that covers the main landmarks in a single loop. Operators publish routes, timings and fares online, so you can book a seat before you travel."
+      },
+      "mockups": {
+        "title": "What visibility looks like",
+        "intro": "Search results, People also ask and AI answers for a real Chalo page.",
+        "media": "2026/07/Container-2.png",
+        "alt": "Google results, People also ask and an answer engine view for Chalo's Mumbai Darshan bus page"
+      },
+      "charts": {
+        "title": "Rankings and traffic",
+        "intro": "Chart shapes are illustrative until client data is supplied.",
+        "items": [
+          {
+            "title": "Keywords in top positions",
+            "placeholder": "Keyword ranking data",
+            "points": [
+              4,
+              6,
+              9,
+              15,
+              24,
+              38,
+              52,
+              70,
+              86,
+              100
+            ]
+          },
+          {
+            "title": "Organic sessions",
+            "placeholder": "Organic traffic data",
+            "points": [
+              10,
+              12,
+              11,
+              17,
+              22,
+              31,
+              44,
+              55,
+              74,
+              92
+            ]
+          }
+        ]
+      }
+    },
+    "cases": [
+      "chalo-seo-case-study-blocked-page-ranked-45-days"
+    ],
+    "related": [
+      "website-development-maintenance",
+      "content-creative",
+      "performance-marketing"
+    ],
+    "cta": {
+      "title": "Be the answer your buyers get",
+      "text": "Ask us how your brand shows up in search and AI answers today."
+    },
+    "color": "#3D74FF",
+    "tools": [
+      "google",
+      "googlesearchconsole",
+      "googleanalytics",
+      "chatgpt",
+      "perplexity",
+      "googlegemini"
+    ],
+    "page": {
+      "heroCta": "Let’s talk growth",
+      "three": [
+        {
+          "key": "SEO",
+          "title": "Rank",
+          "text": "Earn a place in Google results for the searches that bring buyers."
+        },
+        {
+          "key": "AEO",
+          "title": "Answer",
+          "text": "Make your page the direct answer in featured snippets and People also ask."
+        },
+        {
+          "key": "GEO",
+          "title": "Get cited",
+          "text": "Help ChatGPT, Gemini and Perplexity name your brand when they answer."
+        }
+      ],
+      "threeTitle": "Three ways to be found",
+      "caseTitle": "Chalo, Mumbai Darshan bus page",
+      "caseText": "A page that search engines were blocked from became a top result and an AI Overview source in 45 days.",
+      "proofTitle": "What moved for our clients",
+      "proofText": "Figures from Search Console and GA4 reports. Each compares one period with the one before, so the period sits next to the number.",
+      "pastClient": "Past client",
+      "proof": [
+        {
+          "title": "In Google results",
+          "items": [
+            {
+              "client": "ARKS",
+              "site": "arks.club",
+              "result": "+172%",
+              "label": "clicks",
+              "detail": "1,824 to 4,959 clicks and 18,197 to 37,292 impressions. Organic revenue ₹63,003 to ₹83,269.",
+              "period": "1–15 Sep vs 1–15 Oct 2026"
+            },
+            {
+              "client": "ARKS",
+              "site": "arks.club",
+              "result": "+470%",
+              "label": "organic revenue",
+              "detail": "₹30.6K to ₹1.74L from organic search. Clicks up 94%, organic sessions up 157%.",
+              "period": "Jul vs Aug 2026"
+            },
+            {
+              "client": "Kalakaari Haath",
+              "result": "+40.8%",
+              "label": "impressions",
+              "detail": "371,682 to 523,160 impressions. Organic revenue ₹11.04L to ₹13.11L, product-snippet clicks up 118%.",
+              "period": "Sep vs Oct 2026"
+            },
+            {
+              "client": "Diamond Soiree",
+              "ended": true,
+              "result": "+128.8%",
+              "label": "clicks",
+              "detail": "Schema added after an audit found structured data on 0 of 500 pages. CTR 1.60% to 2.85%, organic appointments 0 to 4, Google Business Profile calls 13 to 26.",
+              "period": "Aug 2026"
+            },
+            {
+              "client": "Art & Forge",
+              "result": "+30.6%",
+              "label": "organic purchases",
+              "detail": "47 organic purchases and $44,570 in organic revenue. CTR 2.8% to 4.1%.",
+              "period": "Aug 2026"
+            }
+          ]
+        },
+        {
+          "title": "In AI answers",
+          "items": [
+            {
+              "client": "Blackcoffee Media",
+              "result": "1 lead",
+              "label": "from a Claude answer",
+              "detail": "A jewellery brand in Chennai found us by asking Claude for the best agencies for jewellery brands in India.",
+              "period": "14 Aug 2026"
+            },
+            {
+              "client": "ARKS",
+              "site": "arks.club",
+              "result": "+348%",
+              "label": "generative-AI impressions",
+              "detail": "3,249 to 14,565. Cited in Google AI Overviews for “perfume day” (2.9K monthly searches) and “arks ranbir kapoor brand”.",
+              "period": "",
+              "periodPending": "Period for the ARKS AI figure"
+            },
+            {
+              "client": "Kalakaari Haath",
+              "result": "12 of 12",
+              "label": "tracked keywords cite the site in AI Overviews",
+              "detail": "AI feature impressions 3,735 to 5,374.",
+              "period": "1–27 Sep 2026"
+            },
+            {
+              "client": "Kalakaari Haath",
+              "result": "82",
+              "label": "AI citations across 27 pages",
+              "detail": "AI-referred traffic up 80% in India and 23% globally on the month before.",
+              "period": "Aug 2026"
+            },
+            {
+              "client": "Extenteam",
+              "ended": true,
+              "result": "Days",
+              "label": "from a new post to AI snippets",
+              "detail": "A newly published blog post started showing in AI snippets for long-tail questions within days.",
+              "period": "Sep 2025"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "slug": "website-development-maintenance",
+    "name": "Website Development & CRO",
+    "draft": [
+      "answer",
+      "capabilities",
+      "process",
+      "showcase"
+    ],
+    "short": "Fast Shopify, WordPress and headless builds that convert.",
+    "seo": {
+      "title": "Website Development, CRO and Maintenance | Blackcoffee",
+      "description": "Shopify, WordPress and headless website development with A/B testing, funnel CRO and ongoing maintenance for growing D2C brands."
+    },
+    "hero": {
+      "eyebrow": "Websites, CRO and care",
+      "h1": "Websites built to load fast and sell",
+      "answer": "Blackcoffee Media designs, builds and maintains Shopify, WordPress and headless websites, then keeps improving them with A/B tests and funnel analysis. Every design decision is made to move conversion rate and revenue. After launch we handle updates, monitoring, speed and fixes, so your store stays healthy while ads send it traffic."
+    },
+    "capabilities": [
+      {
+        "title": "Design and build",
+        "text": "The infrastructure your growth runs on.",
+        "items": [
+          "Shopify, WordPress and headless builds",
+          "Landing pages for campaigns",
+          "Analytics and tracking setup"
+        ]
+      },
+      {
+        "title": "Conversion rate optimisation",
+        "text": "Ongoing testing across the funnel.",
+        "items": [
+          "A/B testing",
+          "Funnel CRO",
+          "Checkout and product page improvements"
+        ]
+      },
+      {
+        "title": "Maintenance",
+        "text": "Care after launch, on a schedule.",
+        "items": [
+          "Updates and backups",
+          "Uptime and speed monitoring",
+          "Fixes and small improvements"
+        ]
+      }
+    ],
+    "process": {
+      "title": "Build, then keep building",
+      "steps": [
+        {
+          "title": "Map the funnel",
+          "text": "Find where visitors leave and why."
+        },
+        {
+          "title": "Design",
+          "text": "Prototype the pages that carry revenue."
+        },
+        {
+          "title": "Build",
+          "text": "Ship clean, fast code on the platform that fits."
+        },
+        {
+          "title": "Test",
+          "text": "Run A/B tests and keep what wins."
+        },
+        {
+          "title": "Maintain",
+          "text": "Patch, monitor and tune every month."
+        }
+      ]
+    },
+    "results": {
+      "title": "What we hold a site to",
+      "items": [
+        {
+          "placeholder": "Conversion rate lift",
+          "label": "change in conversion rate"
+        },
+        {
+          "placeholder": "Load time",
+          "label": "largest contentful paint"
+        },
+        {
+          "placeholder": "Uptime",
+          "label": "monitored availability"
+        },
+        {
+          "placeholder": "Tests shipped",
+          "label": "A/B tests per quarter"
+        }
+      ]
+    },
+    "showcase": {
+      "type": "website",
+      "browsers": {
+        "title": "Scroll through the work",
+        "intro": "Full-page views inside the browser. Client screenshots replace the drawn pages.",
+        "items": [
+          {
+            "url": "healthcare platform",
+            "media": "2026/07/Container-6.png",
+            "alt": "A healthcare website on a laptop with the headline Compassion meets precision",
+            "caption": "Healthcare site"
+          },
+          {
+            "url": "your-d2c-store.com",
+            "placeholder": "Full-page screenshot: D2C storefront",
+            "variant": "store"
+          },
+          {
+            "url": "campaign landing page",
+            "placeholder": "Full-page screenshot: landing page",
+            "variant": "landing"
+          }
+        ]
+      },
+      "scores": {
+        "title": "Speed you can check",
+        "intro": "Lighthouse-style scores for a delivered site.",
+        "items": [
+          {
+            "label": "Performance",
+            "placeholder": "Performance score"
+          },
+          {
+            "label": "Accessibility",
+            "placeholder": "Accessibility score"
+          },
+          {
+            "label": "Best practices",
+            "placeholder": "Best practices score"
+          },
+          {
+            "label": "SEO",
+            "placeholder": "SEO score"
+          }
+        ]
+      },
+      "care": {
+        "title": "The maintenance loop",
+        "intro": "What happens after launch, repeated every month.",
+        "steps": [
+          "Monitor",
+          "Back up",
+          "Update",
+          "Test",
+          "Improve",
+          "Report"
+        ]
+      }
+    },
+    "cases": [
+      "a-coffee-called-folks-case-study-3-roas-d2c-growth",
+      "wearified-d2c-beauty-brand-meta-ads-case-study"
+    ],
+    "related": [
+      "performance-marketing",
+      "seo-aeo-geo",
+      "content-creative"
+    ],
+    "cta": {
+      "title": "Fix the page your ads land on",
+      "text": "Send us your URL. We will tell you where it is losing buyers."
+    },
+    "color": "#1FC27D",
+    "tools": [
+      "shopify",
+      "wordpress",
+      "woocommerce",
+      "nextdotjs",
+      "react",
+      "figma",
+      "framer",
+      "gsap"
+    ],
+    "page": {
+      "heroCta": "Let’s talk growth",
+      "heroSecondary": "See the sites",
+      "heroShot": "arks",
+      "platformsTitle": "Built on",
+      "chapters": {
+        "build": {
+          "work": "Sites we designed and built",
+          "show": [
+            "insitu",
+            "arks",
+            "arca",
+            "soulful-bhajans",
+            "coldbrew"
+          ]
+        },
+        "cro": {
+          "work": "Landing pages for paid campaigns",
+          "show": [
+            "welingkar-hybrid",
+            "welingkar-pgpem",
+            "welingkar-media",
+            "embarc"
+          ]
+        },
+        "care": {
+          "work": "Stores we look after",
+          "show": [
+            "nirmooha",
+            "vivinia",
+            "safari-stitch",
+            "complimento"
+          ]
+        }
+      },
+      "loopCenter": "Every month",
+      "visit": "Visit",
+      "hover": "Hover a site to scroll through it."
+    }
+  },
+  {
+    "slug": "content-creative",
+    "name": "Content & Creative",
+    "draft": [
+      "capabilities",
+      "process"
+    ],
+    "short": "Ads, video and brand assets made at performance pace, with an AI studio inside.",
+    "seo": {
+      "title": "Content & Creative Agency for D2C Brands | Blackcoffee",
+      "description": "Ad creative, UGC, video, brand systems and copy, plus AI creatives directed by designers. High volume, high variety, tied to what the data says."
+    },
+    "hero": {
+      "h1": "Creative that keeps your growth engine running",
+      "answer": "We produce ads, copy, video and brand assets that keep your growth engine running. Built for performance pace: high volume, high variety, always tied to what the data is actually telling us. Our AI studio adds product scenes and variations at testing volume, directed by the same designers."
+    },
+    "capabilities": [
+      {
+        "title": "Ad creative, UGC and video",
+        "text": "Made to stop the scroll, then sell.",
+        "items": [
+          "Statics and carousels",
+          "Stories and reels",
+          "Creator-made UGC"
+        ]
+      },
+      {
+        "title": "Brand systems and copywriting",
+        "text": "One voice and one look in every placement.",
+        "items": [
+          "Brand guidelines",
+          "Campaign copy",
+          "Templates for fast production"
+        ]
+      },
+      {
+        "title": "AI creatives",
+        "text": "On-brand creative at testing volume, directed by people.",
+        "items": [
+          "Product scenes",
+          "Variations at volume",
+          "Human direction"
+        ]
+      }
+    ],
+    "process": {
+      "title": "Brief to batch",
+      "steps": [
+        {
+          "title": "Collect",
+          "text": "Product shots, brand rules and the ads that already won."
+        },
+        {
+          "title": "Direct",
+          "text": "Angles and art direction are written before anything is made."
+        },
+        {
+          "title": "Produce",
+          "text": "Designers, editors, creators and AI tools build in batches."
+        },
+        {
+          "title": "Refine",
+          "text": "Every asset is checked for brand fit and product accuracy."
+        },
+        {
+          "title": "Test",
+          "text": "Winners inform the next batch, in 48-hour creative cycles."
+        }
+      ]
+    },
+    "results": {
+      "title": "What this service is measured by",
+      "items": [
+        {
+          "placeholder": "Assets per month",
+          "label": "creatives delivered"
+        },
+        {
+          "placeholder": "Turnaround",
+          "label": "from brief to first batch"
+        },
+        {
+          "placeholder": "CTR change",
+          "label": "against previous creative"
+        },
+        {
+          "placeholder": "Cost per asset",
+          "label": "compared with a studio shoot"
+        }
+      ]
+    },
+    "showcase": {
+      "type": "content",
+      "compare": {
+        "title": "Before and after",
+        "intro": "Drag the handle. These drawn frames stand in for the real work.",
+        "before": "Plain product photo",
+        "after": "Directed AI scene",
+        "placeholder": "Before and after pair from the founder"
+      },
+      "gallery": {
+        "title": "The generated wall",
+        "intro": "A gallery ready for real creative. Each tile below is placeholder art.",
+        "items": [
+          {
+            "placeholder": "AI creative: festive campaign",
+            "format": "4:5",
+            "seed": 3
+          },
+          {
+            "placeholder": "AI creative: skincare still life",
+            "format": "1:1",
+            "seed": 9
+          },
+          {
+            "placeholder": "AI creative: fashion editorial",
+            "format": "4:5",
+            "seed": 14
+          },
+          {
+            "placeholder": "AI creative: beverage splash",
+            "format": "1:1",
+            "seed": 21
+          },
+          {
+            "placeholder": "AI creative: jewellery macro",
+            "format": "4:5",
+            "seed": 27
+          },
+          {
+            "placeholder": "AI creative: home decor scene",
+            "format": "1:1",
+            "seed": 33
+          }
+        ]
+      }
+    },
+    "page": {
+      "heroCta": "Let’s talk growth",
+      "heroSecondary": "See the formats",
+      "heroMedia": "2026/07/Container-4.png",
+      "heroAlt": "Feed ad creatives for EZRA, ARKS and Nirmooha",
+      "formatsTitle": "Every format the feed asks for",
+      "formatsText": "Each frame is a slot for real work. Send the files and they drop straight in.",
+      "formats": [
+        {
+          "label": "Static",
+          "ar": "1/1",
+          "media": "2026/08/image_1024.png",
+          "alt": "Blackcoffee ad creative reading Ads that actually work"
+        },
+        {
+          "label": "Carousel",
+          "ar": "4/5"
+        },
+        {
+          "label": "Story",
+          "ar": "9/16"
+        },
+        {
+          "label": "Reel",
+          "ar": "9/16"
+        },
+        {
+          "label": "UGC video",
+          "ar": "9/16"
+        },
+        {
+          "label": "Brand film",
+          "ar": "16/9"
+        }
+      ],
+      "ugcTitle": "UGC from our own creator network",
+      "ugcText": "Briefed and paid through one portal, so creator video arrives at the same pace as the rest of the creative.",
+      "aiTitle": "AI creatives, directed by people who run the ads",
+      "aiText": "Generative tools give us more angles to test, faster, without a new shoot each time. Designers direct every batch and check it for brand fit and product accuracy before it ships.",
+      "aiToolsTitle": "In the AI studio",
+      "aiTools": [
+        "muse",
+        "midjourney",
+        "chatgpt",
+        "googlegemini",
+        "runway",
+        "kling",
+        "higgsfield",
+        "elevenlabs",
+        "firefly"
+      ],
+      "compareTitle": "Before and after",
+      "compareText": "Drag the handle. A plain product photo on one side, the directed AI scene on the other. Real pairs replace these slots.",
+      "before": "Before: product photo",
+      "after": "After: AI scene",
+      "galleryTitle": "From the AI studio",
+      "gallerySlot": "AI creative to feature"
+    },
+    "cases": [
+      "arks-case-study-celebrity-lifestyle-brand-70-percent-growth"
+    ],
+    "related": [
+      "performance-marketing",
+      "social-media-management",
+      "retention-lifecycle"
+    ],
+    "cta": {
+      "title": "Feed your ad account something new",
+      "text": "Send three product photos and a brief. We will show you what a first batch looks like."
+    },
+    "color": "#9A6BFF",
+    "tools": [
+      "figma",
+      "photoshop",
+      "illustrator",
+      "premiere",
+      "aftereffects",
+      "canva",
+      "capcut"
+    ]
+  },
+  {
+    "slug": "retention-lifecycle",
+    "name": "Retention & Lifecycle",
+    "draft": [
+      "process",
+      "showcase"
+    ],
+    "short": "WhatsApp, email and SMS flows that turn first orders into repeat ones.",
+    "seo": {
+      "title": "Retention & Lifecycle Marketing Agency | Blackcoffee",
+      "description": "WhatsApp, email and SMS flows, CRM management and Klaviyo and MoEngage builds that turn first-time buyers into repeat customers."
+    },
+    "hero": {
+      "h1": "Turn first orders into repeat customers",
+      "answer": "We build the retention infrastructure that converts first-time buyers into repeat customers. WhatsApp, email and SMS flows on Klaviyo and MoEngage, designed around your actual customer journey, not a generic template. The customers you have already paid to acquire are where the next sale costs least."
+    },
+    "capabilities": [
+      {
+        "title": "WhatsApp, email and SMS",
+        "text": "Flows that reach people where they read.",
+        "items": [
+          "Welcome and abandoned cart",
+          "Post-purchase and reviews",
+          "Replenishment and win-back"
+        ]
+      },
+      {
+        "title": "CRM management",
+        "text": "Clean lists and segments that mean something.",
+        "items": [
+          "Segments by behaviour and value",
+          "Campaign calendars",
+          "List health and deliverability"
+        ]
+      },
+      {
+        "title": "Klaviyo and MoEngage builds",
+        "text": "Set up properly once, then improved every month.",
+        "items": [
+          "Setup and migration",
+          "Store event tracking",
+          "Templates and testing"
+        ]
+      }
+    ],
+    "process": {
+      "title": "From one order to many",
+      "steps": [
+        {
+          "title": "Audit",
+          "text": "Read repeat rate, existing flows and list health."
+        },
+        {
+          "title": "Segment",
+          "text": "Group customers by what they bought and when."
+        },
+        {
+          "title": "Build",
+          "text": "Write and design the flows, channel by channel."
+        },
+        {
+          "title": "Test",
+          "text": "Timing, offers and copy tested against a holdout."
+        },
+        {
+          "title": "Report",
+          "text": "Revenue from flows, read with you every month."
+        }
+      ]
+    },
+    "results": {
+      "title": "What this service is measured by",
+      "items": [
+        {
+          "placeholder": "Repeat purchase rate",
+          "label": "customers who order again"
+        },
+        {
+          "placeholder": "Revenue from flows",
+          "label": "share of store revenue"
+        },
+        {
+          "placeholder": "Customer lifetime value",
+          "label": "change over twelve months"
+        },
+        {
+          "placeholder": "Flow conversion rate",
+          "label": "orders per message sent"
+        }
+      ]
+    },
+    "showcase": {
+      "type": "retention"
+    },
+    "page": {
+      "heroCta": "Let’s talk growth",
+      "heroSecondary": "See a customer journey",
+      "heroMedia": "2026/07/Container-5.png",
+      "heroAlt": "A WhatsApp cart reminder with a discount code, shown on a phone",
+      "journeyTitle": "One customer, sixty days",
+      "journeyText": "A sample journey across three channels. Yours is built from your own store data.",
+      "channels": {
+        "whatsapp": "WhatsApp",
+        "email": "Email",
+        "sms": "SMS"
+      },
+      "journey": [
+        {
+          "when": "Minute 0",
+          "channel": "email",
+          "title": "Welcome",
+          "text": "Thanks for joining. Here is where to start."
+        },
+        {
+          "when": "1 hour",
+          "channel": "whatsapp",
+          "title": "Cart reminder",
+          "text": "You left something behind. Your cart is saved."
+        },
+        {
+          "when": "Day 2",
+          "channel": "sms",
+          "title": "Order shipped",
+          "text": "Your order is on its way. Track it here."
+        },
+        {
+          "when": "Day 10",
+          "channel": "email",
+          "title": "Review request",
+          "text": "How was it? Tell us in one tap."
+        },
+        {
+          "when": "Day 30",
+          "channel": "whatsapp",
+          "title": "Replenish",
+          "text": "Running low? Reorder in one message."
+        },
+        {
+          "when": "Day 60",
+          "channel": "email",
+          "title": "Win-back",
+          "text": "It has been a while. Here is what is new."
+        }
+      ],
+      "resultsTitle": "Numbers to add",
+      "resultsText": "Space for retention results you choose to show. Nothing here is filled in until you send it."
+    },
+    "cases": [],
+    "related": [
+      "performance-marketing",
+      "content-creative",
+      "website-development-maintenance"
+    ],
+    "cta": {
+      "title": "Sell again to the customers you already have",
+      "text": "Tell us your store and platform. We will show you the flows you are missing."
+    },
+    "color": "#22C7E8",
+    "tools": [
+      "klaviyo",
+      "moengage",
+      "whatsapp",
+      "shopify",
+      "gmail",
+      "googleanalytics"
+    ]
+  },
+  {
+    "slug": "affiliate-marketing",
+    "name": "Affiliate Marketing",
+    "draft": [
+      "answer",
+      "capabilities",
+      "process",
+      "showcase",
+      "h1"
+    ],
+    "short": "Partners who are paid when you are.",
+    "seo": {
+      "title": "Affiliate Marketing Agency for D2C | Blackcoffee",
+      "description": "Affiliate programme setup, partner recruitment, tracking and payouts for D2C brands, where you pay for agreed outcomes rather than impressions."
+    },
+    "hero": {
+      "eyebrow": "Partner-led growth",
+      "h1": "Affiliate marketing that pays for outcomes",
+      "answer": "Affiliate marketing lets publishers, creators and partners sell for your brand in return for a commission on agreed results. Blackcoffee Media sets up the programme, recruits suitable partners, handles tracking and payouts, and removes traffic that does not add value. You pay for sales or leads rather than for impressions."
+    },
+    "capabilities": [
+      {
+        "title": "Programme design",
+        "text": "Commission rules that protect margin.",
+        "items": [
+          "Offer and commission structure",
+          "Tracking and attribution",
+          "Terms and brand rules"
+        ]
+      },
+      {
+        "title": "Partner network",
+        "text": "The right partners, not every partner.",
+        "items": [
+          "Publisher and creator recruitment",
+          "Onboarding and creative kits",
+          "Performance tiers"
+        ]
+      },
+      {
+        "title": "Operations",
+        "text": "Clean traffic and on-time payouts.",
+        "items": [
+          "Validation and fraud checks",
+          "Payout runs",
+          "Reporting by partner"
+        ]
+      }
+    ],
+    "process": {
+      "title": "Launch a programme",
+      "steps": [
+        {
+          "title": "Model",
+          "text": "Work out what you can pay per sale and still profit."
+        },
+        {
+          "title": "Set up",
+          "text": "Choose tracking, terms and attribution windows."
+        },
+        {
+          "title": "Recruit",
+          "text": "Invite partners whose audience matches yours."
+        },
+        {
+          "title": "Activate",
+          "text": "Give them offers and creative worth sharing."
+        },
+        {
+          "title": "Validate and pay",
+          "text": "Check orders, settle commissions, grow the best."
+        }
+      ]
+    },
+    "results": {
+      "title": "What we measure",
+      "intro": "The numbers we report every month, for each partner type and in total.",
+      "items": [
+        {
+          "title": "Affiliate revenue share",
+          "text": "How much of your online revenue partners bring in."
+        },
+        {
+          "title": "Active partners",
+          "text": "Partners with at least one sale this month."
+        },
+        {
+          "title": "Cost per acquisition",
+          "text": "The commission you actually pay for each order."
+        },
+        {
+          "title": "Validation rate",
+          "text": "The share of orders approved for payout after returns and fraud checks."
+        }
+      ]
+    },
+    "showcase": {
+      "type": "affiliate",
+      "flow": {
+        "title": "Where the money moves",
+        "intro": "A partner sends a buyer. The sale is tracked, checked, then paid.",
+        "partners": [
+          "Publishers",
+          "Creators",
+          "Coupon and deal sites",
+          "Review sites"
+        ],
+        "steps": [
+          "Tracked click",
+          "Your store",
+          "Order validated",
+          "Commission paid"
+        ]
+      }
+    },
+    "cases": [],
+    "related": [
+      "performance-marketing",
+      "content-creative",
+      "seo-aeo-geo"
+    ],
+    "cta": {
+      "title": "Pay partners when they perform",
+      "text": "We will model what a programme could look like on your margins."
+    },
+    "color": "#FFC21A",
+    "tools": [
+      "shopify",
+      "googleanalytics",
+      "googletagmanager",
+      "whatsapp"
+    ],
+    "page": {
+      "heroCta": "Let’s talk growth",
+      "heroSecondary": "See our affiliate work",
+      "clientTitle": "Affiliate work, live",
+      "client": "checkinternetplans",
+      "clientText": "Check Internet Plans is an affiliate landing page for US households. Visitors compare home internet plans from providers such as AT&T, Xfinity and Frontier, then call to sign up. We run the affiliate marketing behind it.",
+      "measureColumns": [
+        "Measure",
+        "What it tells you"
+      ],
+      "visit": "Visit"
+    }
+  }
+]

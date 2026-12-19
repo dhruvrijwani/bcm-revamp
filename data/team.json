@@ -1,0 +1,318 @@
+[
+  {
+    "name": "Siddarth Padmanabhan",
+    "role": "Co-Founder & Managing Partner",
+    "photo": "2026/07/6-1-e1786205204319.jpg",
+    "alt": "Siddarth Padmanabhan, Co-Founder & Managing Partner at Blackcoffee Media",
+    "leadership": true,
+    "linkedin": "https://www.linkedin.com/in/sidp88",
+    "bio": "Siddarth has spent his career where technology, marketing and finance meet, and has taken several businesses from early stage to scale. At Blackcoffee Media he leads performance-led growth for brands and oversees more than USD 50 million in annual ad spend across global markets. Before this he co-founded Neowise Technologies, an AI-driven lending and debt collection platform for banks and NBFCs that was later acquired by Decentro. He has also led Independent Agency Partnerships for Meta in India, worked as a Senior Account Director at LinkedIn, and run publisher growth at Culture Machine. He teaches and mentors in digital marketing and growth, including guest lectures at institutions and companies across India.",
+    "cutout": {
+      "src": "/media/team/siddarth-padmanabhan.webp",
+      "w": 283,
+      "h": 355
+    }
+  },
+  {
+    "name": "Kirtan Mankad",
+    "role": "Co-Founder & CEO",
+    "photo": "2026/07/9-e1786205757863.jpg",
+    "alt": "Kirtan Mankad, Co-Founder & CEO at Blackcoffee Media",
+    "leadership": true,
+    "linkedin": "https://www.linkedin.com/in/kirtanmankad",
+    "bio": "Kirtan has worked in content, digital media and brand-building for more than 15 years, so he brings a storyteller's instinct to performance marketing. He started as a copywriter at UTV New Media and went on to lead digital at Times Network, then worked in product and international marketing at The Walt Disney Company. He later held partnerships and content roles at Culture Machine, among others. Since co-founding Blackcoffee Media in 2020, he has helped D2C brands like AMAMA, World of Ek and TyresnMore grow profitably by pairing creative thinking with strategy driven by data.",
+    "cutout": {
+      "src": "/media/team/kirtan-mankad.webp",
+      "w": 283,
+      "h": 353
+    }
+  },
+  {
+    "name": "Shweta Goel",
+    "role": "Team Lead - SEO & AEO",
+    "photo": "2026/11/Shweta.png",
+    "alt": "Shweta Goel, Team Lead - SEO & AEO at Blackcoffee Media",
+    "leadership": false,
+    "cutout": {
+      "src": "/media/team/shweta-goel.webp",
+      "w": 501,
+      "h": 702
+    }
+  },
+  {
+    "name": "Shailja Maheshwari",
+    "role": "Senior Graphic Designer",
+    "photo": "2026/11/Sahilja.png",
+    "alt": "Shailja Maheshwari, Senior Graphic Designer at Blackcoffee Media",
+    "leadership": false,
+    "cutout": {
+      "src": "/media/team/shailja-maheshwari.webp",
+      "w": 498,
+      "h": 676
+    }
+  },
+  {
+    "name": "Jasmeet Kaur",
+    "role": "Social Media & Content Strategist",
+    "photo": "2026/11/Jasmeet.png",
+    "alt": "Jasmeet Kaur, Social Media & Content Strategist at Blackcoffee Media",
+    "leadership": false,
+    "cutout": {
+      "src": "/media/team/jasmeet-kaur.webp",
+      "w": 483,
+      "h": 696
+    }
+  },
+  {
+    "name": "Himani Soni",
+    "role": "SEO & AEO strategist",
+    "photo": "2026/11/Himani.png",
+    "alt": "Himani Soni, SEO & AEO strategist at Blackcoffee Media",
+    "leadership": false,
+    "cutout": {
+      "src": "/media/team/himani-soni.webp",
+      "w": 441,
+      "h": 641
+    }
+  },
+  {
+    "name": "Gourab Paul",
+    "role": "Senior Media Strategist",
+    "photo": "2026/11/Gourab.png",
+    "alt": "Gourab Paul, Senior Media Strategist at Blackcoffee Media",
+    "leadership": false,
+    "cutout": {
+      "src": "/media/team/gourab-paul.webp",
+      "w": 442,
+      "h": 633
+    }
+  },
+  {
+    "name": "Antariksha Chowdhury",
+    "role": "Social Media & Content Intern",
+    "photo": "2026/11/Antariksha.png",
+    "alt": "Antariksha Chowdhury, Social Media & Content Intern at Blackcoffee Media",
+    "leadership": false,
+    "cutout": {
+      "src": "/media/team/antariksha-chowdhury.webp",
+      "w": 478,
+      "h": 652
+    }
+  },
+  {
+    "name": "Subavarshini",
+    "role": "Media Strategist",
+    "photo": "2026/11/Subavarshini.png",
+    "alt": "Subavarshini, Media Strategist at Blackcoffee Media",
+    "leadership": false,
+    "cutout": {
+      "src": "/media/team/subavarshini.webp",
+      "w": 509,
+      "h": 659
+    }
+  },
+  {
+    "name": "Vasudev",
+    "role": "Senior Graphic Designer",
+    "photo": "2026/11/Vasudev.png",
+    "alt": "Vasudev, Senior Graphic Designer at Blackcoffee Media",
+    "leadership": false,
+    "cutout": {
+      "src": "/media/team/vasudev.webp",
+      "w": 555,
+      "h": 646
+    }
+  },
+  {
+    "name": "Usama Kalondra",
+    "role": "Content- Operations",
+    "photo": "2026/11/Usama.png",
+    "alt": "Usama Kalondra, Content- Operations at Blackcoffee Media",
+    "leadership": false,
+    "cutout": {
+      "src": "/media/team/usama-kalondra.webp",
+      "w": 509,
+      "h": 558
+    }
+  },
+  {
+    "name": "Aaron Mark Singh",
+    "role": "Senior Media Strategist",
+    "photo": "2026/07/1-e1786205832184.jpg",
+    "alt": "Aaron Mark Singh, Senior Media Strategist at Blackcoffee Media",
+    "leadership": false,
+    "cutout": {
+      "src": "/media/team/aaron-mark-singh.webp",
+      "w": 283,
+      "h": 332
+    }
+  },
+  {
+    "name": "Akshay Gunjal",
+    "role": "Senior Media Strategist",
+    "photo": "2026/07/2-e1786205809907.jpg",
+    "alt": "Akshay Gunjal, Senior Media Strategist at Blackcoffee Media",
+    "leadership": false,
+    "cutout": {
+      "src": "/media/team/akshay-gunjal.webp",
+      "w": 283,
+      "h": 336
+    }
+  },
+  {
+    "name": "Ankit Solanki",
+    "role": "Assistant Team Lead - Design Strategy",
+    "photo": "2026/07/3-e1786205796116.jpg",
+    "alt": "Ankit Solanki, Assistant Team Lead - Design Strategy at Blackcoffee Media",
+    "leadership": false,
+    "cutout": {
+      "src": "/media/team/ankit-solanki.webp",
+      "w": 283,
+      "h": 340
+    }
+  },
+  {
+    "name": "Dhruv Rijvani",
+    "role": "Full Stack developer",
+    "photo": "2026/07/14-e1786205727783.jpg",
+    "alt": "Dhruv Rijvani, Full Stack developer at Blackcoffee Media",
+    "leadership": false,
+    "cutout": {
+      "src": "/media/team/dhruv-rijvani.webp",
+      "w": 261,
+      "h": 354
+    }
+  },
+  {
+    "name": "Diksha Poddar",
+    "role": "Senior Media Strategist",
+    "photo": "2026/07/7-e1786205782820.jpg",
+    "alt": "Diksha Poddar, Senior Media Strategist at Blackcoffee Media",
+    "leadership": false,
+    "cutout": {
+      "src": "/media/team/diksha-poddar.webp",
+      "w": 283,
+      "h": 347
+    }
+  },
+  {
+    "name": "Dipangshi Raychoudhury",
+    "role": "Content Strategist",
+    "photo": "2026/07/13-e1786205567927.jpg",
+    "alt": "Dipangshi Raychoudhury, Content Strategist at Blackcoffee Media",
+    "leadership": false,
+    "cutout": {
+      "src": "/media/team/dipangshi-raychoudhury.webp",
+      "w": 244,
+      "h": 331
+    }
+  },
+  {
+    "name": "Jalnidhi Singh",
+    "role": "Senior Content Strategist",
+    "photo": "2026/07/11-e1786205593360.jpg",
+    "alt": "Jalnidhi Singh, Senior Content Strategist at Blackcoffee Media",
+    "leadership": false,
+    "cutout": {
+      "src": "/media/team/jalnidhi-singh.webp",
+      "w": 283,
+      "h": 331
+    }
+  },
+  {
+    "name": "Jaya Thakur",
+    "role": "Assistant Team Lead - Ad Ops",
+    "photo": "2026/07/12-e1786205689749.jpg",
+    "alt": "Jaya Thakur, Assistant Team Lead - Ad Ops at Blackcoffee Media",
+    "leadership": false,
+    "cutout": {
+      "src": "/media/team/jaya-thakur.webp",
+      "w": 283,
+      "h": 344
+    }
+  },
+  {
+    "name": "Maheswari P",
+    "role": "Senior SEO & AEO Strategist",
+    "photo": "2026/07/16-e1786205542951.jpg",
+    "alt": "Maheswari P, Senior SEO & AEO Strategist at Blackcoffee Media",
+    "leadership": false,
+    "cutout": {
+      "src": "/media/team/maheswari-p.webp",
+      "w": 283,
+      "h": 337
+    }
+  },
+  {
+    "name": "Mayashree Paul",
+    "role": "Team Lead - Content Strategy",
+    "photo": "2026/07/Team-images-e1786205276272.png",
+    "alt": "Mayashree Paul, Team Lead - Content Strategy at Blackcoffee Media",
+    "leadership": false,
+    "cutout": {
+      "src": "/media/team/mayashree-paul.webp",
+      "w": 275,
+      "h": 310
+    }
+  },
+  {
+    "name": "Muskaan Garg",
+    "role": "Content Strategist",
+    "photo": "2026/07/18-e1786205516242.jpg",
+    "alt": "Muskaan Garg, Content Strategist at Blackcoffee Media",
+    "leadership": false,
+    "cutout": {
+      "src": "/media/team/muskaan-garg.webp",
+      "w": 283,
+      "h": 343
+    }
+  },
+  {
+    "name": "Nupur Gaur",
+    "role": "Web & App Development Intern",
+    "photo": "2026/03/Team-images-2-e1786205261686.png",
+    "alt": "Nupur Gaur, Web & App Development Intern at Blackcoffee Media",
+    "leadership": false,
+    "cutout": {
+      "src": "/media/team/nupur-gaur.webp",
+      "w": 282,
+      "h": 317
+    }
+  },
+  {
+    "name": "Sahil Arora",
+    "role": "Group Head - Media Strategy",
+    "photo": "2026/07/24-e1786205424810.jpg",
+    "alt": "Sahil Arora, Group Head - Media Strategy at Blackcoffee Media",
+    "leadership": false,
+    "cutout": {
+      "src": "/media/team/sahil-arora.webp",
+      "w": 272,
+      "h": 344
+    }
+  },
+  {
+    "name": "Suheb Khan",
+    "role": "Media Strategist",
+    "photo": "2026/07/26-e1786205386856.jpg",
+    "alt": "Suheb Khan, Media Strategist at Blackcoffee Media",
+    "leadership": false,
+    "cutout": {
+      "src": "/media/team/suheb-khan.webp",
+      "w": 283,
+      "h": 348
+    }
+  },
+  {
+    "name": "Tara Contractor",
+    "role": "Team Lead - People and Culture",
+    "photo": "2026/07/27-e1786205295485.jpg",
+    "alt": "Tara Contractor, Team Lead - People and Culture at Blackcoffee Media",
+    "leadership": false,
+    "cutout": {
+      "src": "/media/team/tara-contractor.webp",
+      "w": 283,
+      "h": 338
+    }
+  }
+]

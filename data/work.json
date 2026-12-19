@@ -1,0 +1,152 @@
+[
+  {
+    "slug": "cherry-blossom-festival-case-study-25-roas-ticket-sales",
+    "client": "Cherry Blossom Festival",
+    "headline": "Direct ticket sales, built from the ground up",
+    "services": [
+      "performance-marketing"
+    ],
+    "sector": "Events",
+    "value": "25+",
+    "label": "ROAS on ticket sales"
+  },
+  {
+    "slug": "zabella-international-case-study",
+    "client": "Zabella",
+    "headline": "Regional creative that travelled to Gulf markets",
+    "services": [
+      "performance-marketing"
+    ],
+    "sector": "Fashion",
+    "value": "7.2x",
+    "label": "ROAS"
+  },
+  {
+    "slug": "how-spjimr-achieved-record-applications-with-data-driven-targeting-and-multi-channel-optimization",
+    "client": "SPJIMR",
+    "headline": "Record applications with multi-channel targeting",
+    "services": [
+      "performance-marketing"
+    ],
+    "sector": "Education",
+    "value": "10x",
+    "label": "applications"
+  },
+  {
+    "slug": "chalo-seo-case-study-blocked-page-ranked-45-days",
+    "client": "Chalo",
+    "headline": "A blocked page to AI Overviews in 45 days",
+    "services": [
+      "seo-aeo-geo",
+      "website-development-maintenance"
+    ],
+    "sector": "Mobility",
+    "value": "100+",
+    "label": "keywords ranking"
+  },
+  {
+    "slug": "arks-case-study-celebrity-lifestyle-brand-70-percent-growth",
+    "client": "ARKS",
+    "headline": "Why the quietest creatives won",
+    "services": [
+      "performance-marketing",
+      "social-media-management",
+      "content-creative"
+    ],
+    "sector": "Lifestyle",
+    "value": "70%",
+    "label": "revenue growth"
+  },
+  {
+    "slug": "khs-case-study",
+    "client": "Kalakaari Haath",
+    "headline": "Scaling without giving up return",
+    "services": [
+      "performance-marketing"
+    ],
+    "sector": "Handmade",
+    "value": "3x",
+    "label": "ROAS"
+  },
+  {
+    "slug": "a-coffee-called-folks-case-study-3-roas-d2c-growth",
+    "client": "A Coffee Called Folks",
+    "headline": "From culture to conversion",
+    "services": [
+      "performance-marketing",
+      "social-media-management",
+      "website-development-maintenance"
+    ],
+    "sector": "Food and beverage",
+    "value": "3+",
+    "label": "consistent ROAS"
+  },
+  {
+    "slug": "how-we-scaled-jsws-campaigns-10x-in-new-markets-while-keeping-lead-costs-nearly-flat",
+    "client": "JSW",
+    "headline": "Ten times the scale in new markets",
+    "services": [
+      "performance-marketing"
+    ],
+    "sector": "Technology platform",
+    "value": "10x",
+    "label": "campaign scale"
+  },
+  {
+    "slug": "wearified-d2c-beauty-brand-meta-ads-case-study",
+    "client": "Wearified",
+    "headline": "A young beauty brand finds its rhythm",
+    "services": [
+      "performance-marketing",
+      "website-development-maintenance"
+    ],
+    "sector": "Beauty",
+    "value": "2.5x",
+    "label": "ROAS increase"
+  },
+  {
+    "slug": "amama-case-study",
+    "client": "AMAMA",
+    "headline": "Two years of compounding growth",
+    "services": [
+      "performance-marketing",
+      "social-media-management"
+    ],
+    "sector": "Jewellery",
+    "value": "600%",
+    "label": "revenue increase"
+  },
+  {
+    "slug": "chalo-case-study-first-ride-activation-re-engagement",
+    "client": "Chalo",
+    "headline": "Turning app installs into first rides",
+    "services": [
+      "performance-marketing"
+    ],
+    "sector": "Mobility",
+    "value": "[[PLACEHOLDER: activation result]]",
+    "label": "first rides"
+  },
+  {
+    "slug": "kra-case-study",
+    "client": "Krā",
+    "headline": "A year of growth, month on month",
+    "services": [
+      "performance-marketing"
+    ],
+    "sector": "D2C",
+    "value": "[[PLACEHOLDER: confirm 17x or 9x]]",
+    "label": "revenue growth"
+  },
+  {
+    "slug": "how-blackcoffee-media-helped-tyres-n-more-to-increase-sales-and-order-values-at-the-least-possible-cost",
+    "client": "Tyres N More",
+    "headline": "More orders at the lowest possible cost",
+    "services": [
+      "performance-marketing"
+    ],
+    "sector": "Automotive",
+    "value": "12.9x",
+    "label": "return on Facebook ad spend"
+  }
+]

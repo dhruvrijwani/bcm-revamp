@@ -1,0 +1,80 @@
+{
+  "primary": [
+    {
+      "label": "Services",
+      "url": "/services/",
+      "mega": true
+    },
+    {
+      "label": "About",
+      "url": "/about-us/"
+    },
+    {
+      "label": "Team",
+      "url": "/our-team/"
+    },
+    {
+      "label": "Blog",
+      "url": "/blogs/"
+    },
+    {
+      "label": "Careers",
+      "url": "/careers/"
+    }
+  ],
+  "cta": {
+    "label": "Contact",
+    "url": "/contact/"
+  },
+  "mega": {
+    "title": "Services",
+    "all": "All services",
+    "external": "Also from Blackcoffee"
+  },
+  "footer": [
+    {
+      "title": "Company",
+      "links": [
+        {
+          "label": "About",
+          "url": "/about-us/"
+        },
+        {
+          "label": "Team",
+          "url": "/our-team/"
+        },
+        {
+          "label": "Blog",
+          "url": "/blogs/"
+        }
+      ]
+    },
+    {
+      "title": "Join",
+      "links": [
+        {
+          "label": "Careers",
+          "url": "/careers/"
+        },
+        {
+          "label": "Open roles",
+          "url": "/brew-with-us/"
+        },
+        {
+          "label": "Contact",
+          "url": "/contact/"
+        }
+      ]
+    }
+  ],
+  "legal": [
+    {
+      "label": "Privacy Policy",
+      "url": "/privacy-policy/"
+    },
+    {
+      "label": "Terms & Conditions",
+      "url": "/terms-and-conditions/"
+    }
+  ]
+}

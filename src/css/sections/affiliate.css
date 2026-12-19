@@ -1,0 +1,15 @@
+@layer sections {
+  .flow { overflow-x: auto; padding: clamp(0.75rem, 2vw, 2rem); border: 1px solid var(--c-line); border-radius: var(--r-l); background: var(--c-surface); }
+  .flow svg { width: 100%; min-width: 46rem; height: auto; max-width: none; }
+  .flow__wires path { fill: none; stroke: rgb(196 163 112 / 0.45); stroke-width: 1.2; }
+  .flow__wires .flow__back { stroke-dasharray: 5 7; }
+  .flow__node rect { fill: var(--c-bg); stroke: var(--c-line); }
+  .flow__node text { fill: var(--c-ink); font: 600 13px var(--f-sans); text-anchor: middle; }
+  .flow__node--step rect { stroke: var(--c-accent); }
+  .flow__dots circle { fill: var(--c-accent-hi); offset-rotate: 0deg; animation: travel 2.6s linear infinite; animation-delay: calc(var(--i, 0) * -0.65s); }
+  .flow__dots .flow__coin { animation-duration: 4.5s; fill: var(--c-accent); }
+  @keyframes travel { from { offset-distance: 0%; } to { offset-distance: 100%; } }
+  .perf thead th { background: var(--c-raised); }
+  .perf { min-width: 40rem; }
+  .perf tbody th { font-weight: 600; }
+}

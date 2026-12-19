@@ -1,0 +1,52 @@
+@font-face { font-family: 'Hanken Grotesk'; src: url('/fonts/hanken-grotesk-latin-wght-normal.woff2') format('woff2'); font-weight: 100 900; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2122, U+2191, U+2193, U+2212, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Hanken Grotesk'; src: url('/fonts/hanken-grotesk-latin-ext-wght-normal.woff2') format('woff2'); font-weight: 100 900; font-display: swap; unicode-range: U+0100-02BA, U+1E00-1E9F, U+20A0-20C0, U+2113, U+A720-A7FF; }
+@font-face { font-family: 'Cormorant Garamond'; src: url('/fonts/cormorant-garamond-latin-500-italic.woff2') format('woff2'); font-weight: 500; font-style: italic; font-display: swap; }
+/* Metric-matched fallback keeps the swap from shifting the layout. */
+@font-face { font-family: 'Hanken Fallback'; src: local('Arial'); size-adjust: 99%; ascent-override: 101%; descent-override: 30%; line-gap-override: 0%; }
+
+@layer tokens {
+  :root {
+    --c-bg: #0e0c0b;
+    --c-surface: #15120f;
+    --c-raised: #1e1915;
+    --c-line: rgb(243 237 227 / 0.13);
+    --c-ink: #f3ede3;
+    --c-muted: #aca295;
+    --c-accent: #c4a370;
+    --c-accent-hi: #e2c393;
+    --c-accent-ink: #17120b;
+    --c-paper: #ece5d8;
+    --c-paper-ink: #17130e;
+    --c-paper-muted: #574e42;
+    --c-paper-accent: #72531f;
+
+    --f-sans: 'Hanken Grotesk', 'Hanken Fallback', system-ui, sans-serif;
+    --f-serif: 'Cormorant Garamond', 'Times New Roman', serif;
+
+    --t-xs: 0.75rem;
+    --t-s: 0.875rem;
+    --t-m: 1rem;
+    --t-l: clamp(1.125rem, 1.05rem + 0.35vw, 1.35rem);
+    --t-h3: clamp(1.6rem, 1.2rem + 1.7vw, 2.75rem);
+    --t-h2: clamp(2.3rem, 1.3rem + 4.2vw, 5.25rem);
+    --t-display: clamp(2.7rem, 1.2rem + 6.4vw, 7rem);
+    --t-hero: clamp(3rem, 0.8rem + 9.4vw, 9.5rem);
+
+    --gutter: clamp(1.25rem, 4vw, 3.5rem);
+    --max: 92rem;
+    --section: clamp(5rem, 10vw, 10rem);
+    --gap: clamp(1rem, 2vw, 2rem);
+    --r-s: 0.5rem;
+    --r-m: 1rem;
+    --r-l: 1.75rem;
+    --header-h: 5rem;
+
+    /* Motion system: see docs/motion-system.md */
+    --ease-pour: cubic-bezier(0.16, 1, 0.3, 1);
+    --ease-stir: cubic-bezier(0.76, 0, 0.24, 1);
+    --d-1: 180ms;
+    --d-2: 450ms;
+    --d-3: 900ms;
+    --stagger: 70ms;
+  }
+}

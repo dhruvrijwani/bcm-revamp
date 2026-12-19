@@ -1,0 +1,55 @@
+@layer sections {
+  .phones { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(15rem, 1fr); gap: var(--gap); overflow-x: auto; padding-block: 1rem 2rem; scroll-snap-type: x mandatory; }
+  .phone { scroll-snap-align: center; justify-self: center; width: min(100%, 19rem); padding: 0.6rem; border-radius: 2.5rem; background: linear-gradient(160deg, #3a3128, #15110e 40%, #2a231c); box-shadow: 0 2rem 4rem rgb(0 0 0 / 0.5); }
+  .phone__screen { border-radius: 2rem; overflow: hidden; background: #fbfaf8; color: #15120f; aspect-ratio: 9 / 18.5; display: flex; flex-direction: column; }
+  .phone__bar { display: flex; align-items: center; gap: 0.5rem; padding: 2.25rem 1rem 0.75rem; font-size: var(--t-s); }
+  .phone__bar i { width: 1.75rem; height: 1.75rem; border-radius: 50%; background: conic-gradient(#c4a370, #5a3a1e, #c4a370); }
+  .phone__post { position: relative; flex: 1; overflow: hidden; }
+  .phone__img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top; transition: transform 6s linear; }
+  .phone:hover .phone__img { transform: scale(1.08); }
+  .phone__shop { display: flex; justify-content: space-between; padding: 0.55rem 1rem; background: var(--c-paper-ink); color: var(--c-ink); font-size: var(--t-xs); font-weight: 700; }
+  .phone__actions { display: flex; gap: 0.75rem; padding: 0.75rem 1rem 0.4rem; }
+  .phone__actions span { width: 1.1rem; height: 1.1rem; border: 1.5px solid currentColor; border-radius: 50%; }
+  .phone__actions span:first-child { background: #d9534f; border-color: #d9534f; animation: beat 2.4s ease-in-out infinite; }
+  .phone__actions span:nth-child(3) { border-radius: 0.2rem; }
+  .phone__lines { padding: 0 1rem 1.25rem; }
+  .phone__lines i { display: block; height: 0.45rem; border-radius: 1rem; background: #e4ded3; margin-top: 0.4rem; }
+  .phone__lines i:last-child { width: 55%; }
+  @keyframes beat { 10% { transform: scale(1.3); } 20% { transform: scale(1); } }
+  @media (min-width: 60em) { .phone:nth-child(2) { translate: 0 -1.5rem; } }
+
+  .cal { border: 1px solid var(--c-line); border-radius: var(--r-m); padding: clamp(0.5rem, 2vw, 1.25rem); background: var(--c-surface); }
+  .cal ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(7, 1fr); gap: clamp(0.2rem, 0.8vw, 0.6rem); }
+  .cal__days { font-size: var(--t-xs); color: var(--c-muted); margin-bottom: 0.6rem !important; text-align: center; }
+  .cal__cell { display: flex; flex-direction: column; justify-content: space-between; aspect-ratio: 1; padding: clamp(0.25rem, 1vw, 0.75rem); border-radius: var(--r-s); background: var(--c-bg); font-size: var(--t-xs); color: var(--c-muted); overflow: hidden; }
+  .cal__cell b { font-weight: 700; color: var(--c-accent-ink); background: var(--c-accent); border-radius: 0.3rem; padding: 0.1rem 0.35rem; font-size: clamp(0.55rem, 1.6vw, 0.75rem); text-align: center; }
+  .cal__cell--C b { background: var(--c-accent-hi); }
+  .cal__cell--S b { background: transparent; color: var(--c-accent-hi); box-shadow: inset 0 0 0 1px var(--c-accent); }
+  .cal__cell--P b { background: var(--c-paper); }
+  .cal__cell--L b { background: #d98b6a; }
+  .js .cal__cell b { opacity: 0; transform: translateY(0.5rem); transition: opacity var(--d-2) var(--ease-pour) calc(var(--i) * 30ms), transform var(--d-2) var(--ease-pour) calc(var(--i) * 30ms); }
+  .js .cal.is-in .cal__cell b { opacity: 1; transform: none; }
+
+  .cal__legend { display: none; }
+  @media (max-width: 40em) {
+    .cal__cell b span { display: none; }
+    .cal__cell b::after { content: attr(data-k); }
+    .cal__legend { display: flex; flex-wrap: wrap; gap: 0.25rem 0.9rem; margin: 0.9rem 0 0; padding: 0; list-style: none; font-size: var(--t-xs); color: var(--c-muted); }
+    .cal__legend b { color: var(--c-accent); }
+  }
+  .reels { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--gap); grid-template-columns: repeat(auto-fit, minmax(min(46%, 14rem), 1fr)); }
+  .reel-tile { position: relative; display: flex; flex-direction: column; justify-content: flex-end; align-items: flex-start; gap: 0.4rem; width: 100%; aspect-ratio: 9 / 16; padding: 1rem; border: 1px solid var(--c-line); border-radius: var(--r-m); overflow: hidden; background: var(--c-raised); text-align: left; isolation: isolate; }
+  .reel-tile__scene { position: absolute; inset: 0; z-index: -1; background: radial-gradient(90% 60% at 50% 20%, #b98d55, #2b1a0d 60%, #100a06); }
+  .reel-tile--1 .reel-tile__scene { background: radial-gradient(90% 70% at 20% 40%, #e2c393, #4a3019 55%, #120c07); }
+  .reel-tile--2 .reel-tile__scene { background: radial-gradient(80% 60% at 80% 60%, #9a6a45, #2a170c 55%, #0e0906); }
+  .reel-tile--3 .reel-tile__scene { background: radial-gradient(100% 60% at 50% 80%, #d0a460, #3a220e 55%, #0f0a06); }
+  .reel-tile__scene i { position: absolute; border-radius: 45% 55% 60% 40%; border: 1px solid rgb(255 236 200 / 0.45); width: 70%; aspect-ratio: 1; left: 15%; top: 22%; animation: swirl 5s linear infinite paused; }
+  .reel-tile__scene i:nth-child(2) { width: 100%; left: 0; top: 14%; animation-duration: 8s; animation-direction: reverse; }
+  .reel-tile__scene i:nth-child(3) { width: 40%; left: 30%; top: 31%; animation-duration: 3.4s; background: rgb(255 236 200 / 0.14); }
+  @keyframes swirl { to { transform: rotate(360deg); } }
+  .reel-tile:hover i, .reel-tile:focus-visible i, .reel-tile[aria-pressed='true'] i { animation-play-state: running; }
+  .reel-tile__play { position: absolute; top: 1rem; right: 1rem; width: 2.25rem; height: 2.25rem; border-radius: 50%; background: rgb(14 12 11 / 0.65); }
+  .reel-tile__play::after { content: ''; position: absolute; inset: 0; margin: auto; width: 0; height: 0; translate: 2px 0; border-left: 0.7rem solid var(--c-ink); border-block: 0.45rem solid transparent; }
+  .reel-tile:hover .reel-tile__play::after, .reel-tile[aria-pressed='true'] .reel-tile__play::after { translate: 0; width: 0.6rem; height: 0.75rem; border: 0; border-inline: 0.2rem solid var(--c-ink); }
+  .reel-tile__label { font-weight: 600; font-size: 1.05rem; }
+}

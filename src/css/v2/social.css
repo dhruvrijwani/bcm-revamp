@@ -1,0 +1,67 @@
+/* Social Media Management (design v2). Pink, and built out of the feed itself. */
+@layer page {
+  .sm-hero { background: var(--svc); padding: calc(var(--header-h) + clamp(2rem, 5vw, 4.5rem)) 0 clamp(3.5rem, 7vw, 6rem); overflow: hidden; }
+  .sm-hero__grid { display: grid; gap: clamp(3rem, 6vw, 4rem); align-items: center; }
+  .sm-hero__copy { display: grid; gap: clamp(1.5rem, 3vw, 2.25rem); justify-items: start; }
+  .sm-hero__title { font-size: clamp(2.9rem, 1.1rem + 5.8vw, 7.25rem); font-weight: 820; letter-spacing: -0.058em; line-height: 0.9; max-width: 11ch; }
+  .sm-hero__text { font-size: var(--fs-l); max-width: 36rem; color: #3a0017; }
+  .sm-hero .pill::before { background: var(--crema); }
+  .sm-hero .textlink { text-decoration-color: #000; }
+
+  /* three posts, fanned like a hand of cards */
+  .sm-fan { position: relative; display: flex; justify-content: center; padding-block: 1rem 2rem; }
+  .sm-fan li { --r: calc((var(--i) - 1) * 9deg); width: min(42%, 15rem); margin-inline: -3%; padding: 0.55rem 0.55rem 0.8rem; border-radius: 1.1rem; background: #fff; box-shadow: 0 30px 60px -30px rgb(80 0 30 / 0.6); transform: rotate(var(--r)) translateY(calc(var(--i) * 0px + (var(--i) - 1) * (var(--i) - 1) * 1.2rem)); transition: transform 0.6s var(--ease); }
+  .sm-fan li:nth-child(2) { z-index: 1; }
+  .sm-fan:hover li { --r: calc((var(--i) - 1) * 13deg); }
+  .sm-fan img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 0.6rem; }
+  .sm-post__top { display: flex; align-items: center; gap: 0.4rem; padding: 0.15rem 0.2rem 0.55rem; font-size: 0.75rem; font-weight: 700; color: #000; }
+  .sm-post__top i { width: 1.25rem; height: 1.25rem; border-radius: 50%; background: conic-gradient(#FEDA75, #FA7E1E, #D62976, #962FBF, #4F5BD5, #FEDA75); }
+  @media (min-width: 62em) {
+    .sm-hero { min-height: min(54rem, 100svh); display: grid; align-items: center; }
+    .sm-hero__grid { grid-template-columns: 1.05fr 1fr; }
+  }
+
+  /* ---------- the accounts we run ---------- */
+  .accounts { padding-block: var(--space); }
+  .accounts__grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 21rem), 1fr)); }
+  .acct { display: grid; align-content: start; border-radius: var(--r-l); background: var(--milk); overflow: hidden; }
+  .acct__cover { aspect-ratio: 16 / 6; overflow: hidden; background: repeating-linear-gradient(135deg, rgb(0 0 0 / 0.05) 0 2px, transparent 2px 14px), var(--latte); }
+  .acct__cover img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
+  .acct__head { display: grid; grid-template-columns: auto 1fr; gap: 0.15rem 0.9rem; align-items: start; padding: 0.7rem 1.25rem 0; }
+  .acct__avatar { grid-row: 1 / span 2; margin-top: -2.6rem; display: grid; place-items: center; width: 4.25rem; height: 4.25rem; border-radius: 50%; border: 4px solid var(--milk); background: #000; color: #fff; font-size: 1.6rem; font-weight: 800; box-shadow: 0 0 0 2px var(--svc); }
+  .acct__id { display: grid; padding-bottom: 0.1rem; }
+  .acct__id h3 { font-size: var(--fs-l); font-weight: 760; letter-spacing: -0.02em; }
+  .acct__id a { justify-self: start; font-size: var(--fs-s); font-weight: 650; text-decoration-color: var(--svc); text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
+  .acct__id a .icon { display: inline-block; width: 0.95rem; height: 0.95rem; vertical-align: -0.1em; margin-left: 0.15rem; }
+  .acct__id .ph { justify-self: start; padding: 0.15rem 0.6rem; border-radius: 99rem; background: var(--ink); color: var(--crema); font-size: 0.75rem; font-weight: 650; }
+  .acct__sector { grid-column: 2; font-size: var(--fs-s); color: var(--ink-3); }
+  .acct__posts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3px; margin-top: 1.1rem; }
+  .acct__posts .slot { border-radius: 0; border-width: 0; padding: 0.5rem; background: repeating-linear-gradient(135deg, rgb(0 0 0 / 0.06) 0 2px, transparent 2px 12px), var(--latte); }
+  .acct__posts .slot .ph { font-size: 0.6875rem; padding: 0.25rem 0.5rem; }
+
+  /* ---------- the month ---------- */
+  .month { padding-block: var(--space); }
+  .month__grid { display: grid; gap: 3rem clamp(3rem, 6vw, 6rem); }
+  .shead--stack { grid-template-columns: 1fr !important; }
+  .month__key { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; }
+  .month__key li { display: flex; align-items: center; gap: 0.5rem; font-weight: 650; }
+  .month__key i { width: 0.9rem; height: 0.9rem; border-radius: 0.25rem; background: var(--f); }
+  .f-R { --f: var(--svc); } .f-C { --f: #FFC21A; } .f-S { --f: #22C7E8; } .f-P { --f: #F2E8D9; } .f-L { --f: #1FC27D; }
+  .month__days, .month__dates { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; }
+  .month__days li { padding-bottom: 0.5rem; font-size: var(--fs-s); font-weight: 650; color: var(--on-dark-2); }
+  .month__dates li { display: grid; align-content: space-between; aspect-ratio: 1 / 1.05; padding: 0.45rem; border-radius: 0.6rem; background: rgb(255 255 255 / 0.06); }
+  .month__dates li[class] { background: var(--f); color: #000; }
+  .month__n { font-size: var(--fs-s); font-weight: 650; opacity: 0.75; }
+  .month__f { font-size: clamp(0.625rem, 0.5rem + 0.4vw, 0.875rem); font-weight: 760; line-height: 1.1; }
+  @media (min-width: 62em) { .month__grid { grid-template-columns: 0.8fr 1.2fr; align-items: center; } }
+  @media (max-width: 30em) { .month__f { display: none; } }
+
+  /* ---------- reels ---------- */
+  .reels2 { padding-block: var(--space) 0; }
+  .reels2__row { display: grid; grid-template-columns: repeat(4, minmax(10rem, 1fr)); gap: 0.75rem; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 0.5rem; }
+  .reels2__row li { display: grid; gap: 0.6rem; scroll-snap-align: start; font-weight: 650; }
+
+  .sm-results { padding-block: var(--space) 0; }
+  .sm-results .h-l { margin-bottom: clamp(2rem, 4vw, 3rem); }
+  .sm-results .result > a { background: var(--svc); }
+}

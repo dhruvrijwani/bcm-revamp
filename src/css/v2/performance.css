@@ -1,0 +1,84 @@
+/* Performance Marketing (design v2). Orange leads; the page reads like an account review. */
+@layer page {
+  /* ---------- hero ---------- */
+  .pm-hero { background: var(--svc); padding: calc(var(--header-h) + clamp(2rem, 5vw, 4.5rem)) 0 clamp(3rem, 6vw, 5rem); }
+  .pm-hero__grid { display: grid; gap: clamp(2.5rem, 5vw, 4rem); align-items: end; }
+  .pm-hero__copy { display: grid; gap: clamp(1.5rem, 3vw, 2.25rem); justify-items: start; }
+  .pm-hero__title { font-size: clamp(3rem, 1rem + 6.4vw, 8.25rem); font-weight: 820; letter-spacing: -0.06em; line-height: 0.88; max-width: 10.5ch; text-wrap: balance; }
+  .pm-hero__text { font-size: var(--fs-l); max-width: 36rem; color: #2a0d00; }
+  .pm-hero .pill::before { background: var(--crema); }
+  .pm-hero .textlink { text-decoration-color: #000; }
+  .pm-hero__art { margin: 0; overflow: hidden; border-radius: var(--r-l); box-shadow: 0 40px 80px -40px rgb(60 15 0 / 0.75); }
+  .pm-hero__art img { width: 100%; height: 100%; object-fit: cover; }
+  @media (min-width: 62em) {
+    .pm-hero { min-height: min(56rem, 100svh); display: grid; align-items: end; }
+    .pm-hero__grid { grid-template-columns: 1.35fr 0.9fr; }
+    .pm-hero__art { aspect-ratio: 1 / 1.02; }
+  }
+
+  /* ---------- ticker of published results ---------- */
+  .ticker { background: #000; color: var(--crema); padding-block: 1.1rem; }
+  .ticker .marquee { -webkit-mask: none; mask: none; }
+  .ticker ul { gap: 0; padding-right: 0; }
+  .ticker li a { display: flex; align-items: baseline; gap: 0.75rem; padding-inline: clamp(1.5rem, 3vw, 2.5rem); border-right: 1px solid rgb(255 255 255 / 0.2); text-decoration: none; white-space: nowrap; }
+  .ticker b { font-size: clamp(1.6rem, 1.1rem + 1.6vw, 2.6rem); font-weight: 800; letter-spacing: -0.05em; color: var(--svc); }
+  .ticker span { font-weight: 600; }
+  .ticker i { font-style: normal; color: var(--on-dark-2); font-size: var(--fs-s); }
+  .ticker li a:hover span { text-decoration: underline; text-decoration-color: var(--svc); text-underline-offset: 0.25em; }
+  .js .ticker .marquee.is-running ul { animation-duration: 40s; }
+
+  /* ---------- the funnel ---------- */
+  .funnel { padding-block: var(--space); }
+  .funnel__stages { display: grid; gap: 2rem; }
+  .funnel__stages li { display: grid; gap: 0.6rem; align-content: start; }
+  .funnel__bar { display: block; height: 0.9rem; width: calc(100% - var(--i) * 18%); border-radius: 99rem; background: var(--on-dark); opacity: calc(1 - var(--i) * 0.16); transform-origin: left; }
+  .funnel__stages .is-revenue .funnel__bar { width: 100%; background: var(--svc); opacity: 1; }
+  .funnel__key { font-size: var(--fs-xl); font-weight: 800; letter-spacing: -0.04em; color: var(--svc); }
+  .funnel__stages h3 { font-size: var(--fs-l); font-weight: 720; }
+  .funnel__stages p { color: var(--on-dark-2); }
+  @media (min-width: 62em) {
+    .funnel__stages { grid-template-columns: repeat(5, 1fr); gap: 1.25rem; align-items: end; }
+    .funnel__stages li { grid-template-rows: 16rem auto auto 1fr; }
+    .funnel__bar { align-self: end; width: 100%; height: calc(100% - var(--i) * 18%); border-radius: var(--r-m); transform-origin: bottom; }
+    .funnel__stages .is-revenue .funnel__bar { height: 100%; }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .funnel__bar { animation: rise linear both; animation-timeline: view(); animation-range: entry 10% cover 40%; }
+    @keyframes rise { from { transform: scale(0.15); } }
+    @media (max-width: 61.99em) { @keyframes rise { from { transform: scaleX(0.15); } } }
+  }
+
+  /* ---------- two engines ---------- */
+  .engines { padding-block: var(--space); }
+  .engines__pair { display: grid; gap: 0.75rem; }
+  .engine { display: grid; gap: 0.75rem; align-content: start; padding: clamp(1.5rem, 3vw, 2.5rem); border-radius: var(--r-l); background: var(--milk); }
+  .engine__mark .mark { box-sizing: content-box; padding: 0.75rem; border-radius: 1rem; background: #fff; }
+  .engine__name { font-size: var(--fs-3xl); font-weight: 820; letter-spacing: -0.055em; line-height: 0.95; margin-top: 1rem; }
+  .engine__role { font-size: var(--fs-xl); font-weight: 650; letter-spacing: -0.03em; color: var(--ink-2); }
+  .engine ul { display: grid; margin-top: 0.75rem; border-top: 1.5px solid var(--ink); }
+  .engine ul li { padding-block: 0.8rem; border-bottom: 1px solid var(--line); font-weight: 600; }
+  .engine--meta { background: #E7F0FF; }
+  .engine--googleads { background: #FFF4D6; }
+  @media (min-width: 48em) { .engines__pair { grid-template-columns: 1fr 1fr; } }
+  .engines__also { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin-top: 1.5rem; font-weight: 650; }
+  .engines__also > span:first-child { margin-right: 0.5rem; color: var(--ink-2); }
+  .engines__chip { padding: 0.5rem 1rem; border-radius: 99rem; border: 1.5px solid var(--ink); }
+
+  /* ---------- results ---------- */
+  .pm-results { padding-block: var(--space); background: var(--latte); }
+  .pm-results .result > a { background: var(--svc); }
+  .pm-pending { margin-top: clamp(3rem, 6vw, 5rem); }
+  .pm-pending h3 { font-size: var(--fs-xl); font-weight: 760; letter-spacing: -0.03em; }
+  .pm-pending > p { color: var(--ink-2); margin: 0.5rem 0 1.5rem; max-width: 36rem; }
+  .pm-pending .result--pending { min-height: 9rem; }
+
+  /* ---------- inside the accounts ---------- */
+  .pm-work { padding-block: var(--space); }
+  .pm-work__grid { display: grid; gap: 0.75rem; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+  .pm-work__grid figure { margin: 0; display: grid; gap: 0.6rem; }
+  .pm-work__grid img { width: 100%; border-radius: var(--r-m); }
+  .pm-work__grid figcaption { font-size: var(--fs-s); color: var(--on-dark-2); }
+  .pm-work__grid .is-wide { grid-column: 1 / -1; }
+  @media (min-width: 62em) { .pm-work__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } .pm-work__grid .is-wide { grid-column: span 2; } }
+
+}

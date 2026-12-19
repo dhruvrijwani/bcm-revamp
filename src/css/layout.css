@@ -1,0 +1,26 @@
+@layer layout {
+  .wrap { width: min(100% - var(--gutter) * 2, var(--max)); margin-inline: auto; }
+  main { display: block; padding-top: var(--header-h); }
+  .page-home main { padding-top: 0; }
+  .section { padding-block: var(--section); position: relative; }
+  .section--tight { padding-block: calc(var(--section) * 0.55); }
+
+  .section-head { display: grid; gap: 1.5rem; margin-bottom: clamp(2.5rem, 5vw, 4.5rem); }
+  .section-head__side { display: grid; gap: 1rem; align-content: end; justify-items: start; color: var(--c-muted); max-width: 34rem; }
+  @media (min-width: 60em) { .section-head { grid-template-columns: 7fr 5fr; align-items: end; } }
+
+  .page-hero { padding-block: clamp(2rem, 6vw, 5rem) clamp(3rem, 7vw, 6rem); display: grid; gap: 1.75rem; justify-items: start; }
+  .page-hero .display { max-width: 15ch; }
+
+  /* Light editorial band */
+  /* Re-point the tokens so every component inside picks up light-ground colours. */
+  .paper {
+    --c-ink: var(--c-paper-ink);
+    --c-muted: var(--c-paper-muted);
+    --c-accent: var(--c-paper-accent);
+    --c-line: rgb(23 19 14 / 0.22);
+    background: var(--c-paper); color: var(--c-ink); color-scheme: light;
+  }
+  .paper p { color: var(--c-muted); }
+  .paper .eyebrow { color: var(--c-accent); }
+}
