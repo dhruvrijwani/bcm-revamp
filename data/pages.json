@@ -93,13 +93,6 @@
         "label": "Book a strategy call",
         "url": "/contact/"
       }
-    },
-    "reel": {
-      "label": "Blackcoffee Media showreel",
-      "src": "/media/showreel.mp4",
-      "poster": "/media/showreel-poster.webp",
-      "soundOn": "Sound on",
-      "soundOff": "Sound off"
     }
   },
   "services": {

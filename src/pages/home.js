@@ -1,5 +1,5 @@
 // Home page (design v2). Section order: hero, clients, proof, services, products, voices,
-// journal, showreel, closing band with the contact form.
+// journal, closing band with the contact form.
 import { esc, map, icon } from '../lib/html.js';
 import { toolList } from '../partials/v2/tools.js';
 import { productMark } from '../partials/v2/brand.js';
@@ -25,12 +25,6 @@ export default function home(ctx) {
 </section>`;
 
   const clients = clientsBlock(ctx);
-
-  // The showreel: shot wide, so it gets the full width. It grows to the edges as it scrolls in.
-  const reel = `<section class="reel" aria-label="${esc(p.reel.label)}" data-module="reel"><div class="reel__frame">
-  <video muted loop playsinline preload="none" width="1920" height="1080" data-poster="${p.reel.poster}" aria-label="${esc(p.reel.label)}"><source src="${p.reel.src}" type="video/mp4"></video>
-  <button class="reel__sound" type="button" aria-pressed="false"><span class="reel__on">${esc(p.reel.soundOn)}</span><span class="reel__off">${esc(p.reel.soundOff)}</span></button>
-</div></section>`;
 
   const proof = `<section class="proof" aria-labelledby="proof-title" data-module="counters"><div class="wrap">
   <h2 class="sr-only" id="proof-title">${esc(p.proof.title)}</h2>
@@ -87,7 +81,7 @@ export default function home(ctx) {
 
   return {
     url: '/', title: p.seo.title, description: p.seo.description, cls: 'home', v2: true, css: ['home'],
-    body: hero + clients + proof + services + products + voices + journal + reel + closer(ctx, p.cta),
+    body: hero + clients + proof + services + products + voices + journal + closer(ctx, p.cta),
     schema: [S.organization(ctx), { '@context': 'https://schema.org', '@type': 'WebSite', name: ctx.site.name, url: ctx.site.origin + '/' }],
   };
 }
