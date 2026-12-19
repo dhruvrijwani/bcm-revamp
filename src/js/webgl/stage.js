@@ -5,7 +5,10 @@ import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 
 const phone = !matchMedia('(min-width: 62em)').matches;
 const hosts = new Map();
-let renderer, env, active = null, last = 0;
+let renderer, env, active = null, last = 0, smooth = 1 / 60;
+// Pixel density starts at a cap and steps down if the device cannot hold a steady frame rate,
+// because uneven frame times read as jitter far more than a slightly softer image does.
+let dpr = Math.min(devicePixelRatio, phone ? 1.25 : 1.35), slow = 0, checked = 0;
 
 function init() {
   renderer = new WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'high-performance' });
@@ -39,7 +42,7 @@ function size() {
   const s = hosts.get(active);
   const w = active.clientWidth, h = active.clientHeight;
   if (!w || !h) return;
-  renderer.setPixelRatio(Math.min(devicePixelRatio, phone ? 1.25 : 1.6));
+  renderer.setPixelRatio(dpr);
   renderer.setSize(w, h, false);
   s.view.resize(w, h);
   // The first frame starts from the same settled state as the poster, so the swap is seamless.
@@ -48,9 +51,18 @@ function size() {
 
 function frame(ms) {
   const t = ms / 1000;
-  const dt = Math.min(0.033, t - last || 0.016);
+  const raw = Math.min(0.05, t - last || 1 / 60);
   last = t;
+  // An eased time step: single late frames no longer make the beans lurch forward.
+  smooth += (Math.min(raw, 0.033) - smooth) * 0.15;
   const s = hosts.get(active);
+  // Over 2 s, count frames slower than 50 fps; if most are, drop the pixel density a step.
+  if (raw > 0.02) slow++;
+  if (++checked === 120) {
+    if (slow > 60 && dpr > 1) { dpr = Math.max(1, dpr - 0.2); size(); }
+    checked = slow = 0;
+  }
+  const dt = smooth;
   s.view.update(t, dt);
   renderer.render(s.view.scene, s.view.camera);
 }

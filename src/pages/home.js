@@ -1,5 +1,5 @@
-// Home page (design v2). Section order: hero, clients, showreel, proof,
-// services, products, voices, journal, closing band with the contact form.
+// Home page (design v2). Section order: hero, clients, proof, services, products, voices,
+// journal, showreel, closing band with the contact form.
 import { esc, map, icon } from '../lib/html.js';
 import { toolList } from '../partials/v2/tools.js';
 import { productMark } from '../partials/v2/brand.js';
@@ -87,7 +87,7 @@ export default function home(ctx) {
 
   return {
     url: '/', title: p.seo.title, description: p.seo.description, cls: 'home', v2: true, css: ['home'],
-    body: hero + clients + reel + proof + services + products + voices + journal + closer(ctx, p.cta),
+    body: hero + clients + proof + services + products + voices + journal + reel + closer(ctx, p.cta),
     schema: [S.organization(ctx), { '@context': 'https://schema.org', '@type': 'WebSite', name: ctx.site.name, url: ctx.site.origin + '/' }],
   };
 }

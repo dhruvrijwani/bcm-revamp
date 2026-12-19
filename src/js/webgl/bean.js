@@ -4,13 +4,15 @@ import { SphereGeometry, Vector3, MeshPhysicalMaterial, Color, DirectionalLight 
 import { mergeVertices } from 'three/addons/utils/BufferGeometryUtils.js';
 
 export function beanGeometry(fine = true) {
-  let g = new SphereGeometry(1, fine ? 120 : 64, fine ? 72 : 40);
+  // Beans show at 40 to 60 px, so 84 x 52 segments is as smooth as the eye can tell and draws
+  // well under half the vertices of a finer sphere (280 instances add up).
+  let g = new SphereGeometry(1, fine ? 84 : 64, fine ? 52 : 40);
   g.deleteAttribute('normal');
   g.deleteAttribute('uv');
   g = mergeVertices(g);
   const p = g.attributes.position;
   const v = new Vector3();
-  const groove = fine ? 0.0045 : 0.009; // wider crease when there are fewer vertices to draw it
+  const groove = fine ? 0.0062 : 0.009; // wider crease when there are fewer vertices to draw it
   for (let i = 0; i < p.count; i++) {
     v.fromBufferAttribute(p, i);
     // Real beans are never quite symmetrical: one end a little fuller, the outline gently lumpy.
@@ -38,7 +40,9 @@ float bNoise(vec3 x) {
   return mix(mix(mix(bHash(i), bHash(i + vec3(1, 0, 0)), f.x), mix(bHash(i + vec3(0, 1, 0)), bHash(i + vec3(1, 1, 0)), f.x), f.y),
              mix(mix(bHash(i + vec3(0, 0, 1)), bHash(i + vec3(1, 0, 1)), f.x), mix(bHash(i + vec3(0, 1, 1)), bHash(i + vec3(1, 1, 1)), f.x), f.y), f.z);
 }
-float bFbm(vec3 p) { float a = 0.5, s = 0.0; for (int i = 0; i < 4; i++) { s += a * bNoise(p); p = p * 2.03 + 11.7; a *= 0.5; } return s; }
+// Octave count per layer: broad layers need few, only the fine grain needs three.
+float bFbm2(vec3 p) { return 0.5 * bNoise(p) + 0.25 * bNoise(p * 2.03 + 11.7) + 0.125; }
+float bFbm3(vec3 p) { float a = 0.5, s = 0.0; for (int i = 0; i < 3; i++) { s += a * bNoise(p); p = p * 2.03 + 11.7; a *= 0.5; } return s + 0.0625; }
 vec3 bBump(vec3 pos, vec3 n, float h) {
   vec3 sx = dFdx(pos), sy = dFdy(pos);
   vec3 r1 = cross(sy, n), r2 = cross(n, sx);
@@ -50,7 +54,7 @@ vec3 bBump(vec3 pos, vec3 n, float h) {
 
 export function beanMaterial() {
   const m = new MeshPhysicalMaterial({
-    color: 0xffffff, roughness: 0.64, metalness: 0, clearcoat: 0.14, clearcoatRoughness: 0.55, envMapIntensity: 0.38,
+    color: 0xffffff, roughness: 0.64, metalness: 0, envMapIntensity: 0.38,
     // A faint dusty sheen at grazing angles, the dry bloom on a bean that has not been oiled up.
     sheen: 0.35, sheenRoughness: 0.85, sheenColor: new Color(0x7a4a2c),
   });
@@ -58,15 +62,16 @@ export function beanMaterial() {
     sh.vertexShader = 'varying vec3 vBean;\n' + sh.vertexShader.replace('#include <begin_vertex>', '#include <begin_vertex>\n  vBean = position;');
     sh.fragmentShader = NOISE + sh.fragmentShader
       .replace('#include <color_fragment>', `#include <color_fragment>
-  float bMott = bFbm(vBean * 3.2);                       // broad roast variation
-  float bGrain = bFbm(vBean * 13.0);                     // the bean's fine, uneven grain
-  float bWrinkle = bFbm(vBean * vec3(5.0, 7.5, 5.0));    // the shallow folds of the roasted skin
+  float bMott = bFbm2(vBean * 3.2);                      // broad roast variation
+  float bGrain = bFbm3(vBean * 13.0);                    // the bean's fine, uneven grain
+  float bWrinkle = bFbm2(vBean * vec3(5.0, 7.5, 5.0));   // the shallow folds of the roasted skin
   // Fade the grain where it would be smaller than a pixel, so small beans never glitter.
   float bAA = clamp(1.4 - length(fwidth(vBean * 13.0)) * 1.6, 0.0, 1.0);
   float bD = vBean.x - 0.09 * sin(vBean.y * 2.4);
   float bCrease = vBean.z > 0.0 ? exp(-(bD * bD) / 0.006) * max(0.0, 1.0 - vBean.y * vBean.y * 0.85) : 0.0;
   diffuseColor.rgb *= mix(0.72, 1.26, bMott) * mix(0.9, 1.08, bWrinkle) * mix(1.0, mix(0.86, 1.08, bGrain), bAA);
-  float bChaff = smoothstep(0.45, 0.75, bFbm(vBean * vec3(9.0, 28.0, 9.0))) * bCrease;
+  // silverskin only exists in the crease, so the noise for it is only paid for there
+  float bChaff = bCrease > 0.02 ? smoothstep(0.45, 0.75, bFbm2(vBean * vec3(9.0, 28.0, 9.0))) * bCrease : 0.0;
   diffuseColor.rgb = mix(diffuseColor.rgb, vec3(0.62, 0.44, 0.27), bChaff * 0.75);
   diffuseColor.rgb *= 1.0 - 0.7 * exp(-(bD * bD) / 0.0016) * step(0.0, vBean.z);`)
       .replace('#include <roughnessmap_fragment>', `#include <roughnessmap_fragment>
@@ -74,7 +79,7 @@ export function beanMaterial() {
       .replace('#include <normal_fragment_maps>', `#include <normal_fragment_maps>
   normal = bBump(-vViewPosition, normal, (bGrain * 0.01 * bAA + bWrinkle * 0.03 + bMott * 0.016) * faceDirection);`);
   };
-  m.customProgramCacheKey = () => 'bean-raw-3';
+  m.customProgramCacheKey = () => 'bean-raw-4';
   return m;
 }
 
