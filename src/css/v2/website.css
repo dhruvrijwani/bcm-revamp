@@ -41,7 +41,7 @@
   .loop::after { content: ''; position: absolute; inset: 15%; border-radius: 50%; border: 5px solid transparent; border-top-color: var(--green); animation: turn 9s linear infinite; }
   @keyframes turn { to { transform: rotate(360deg); } }
   .loop__steps li { z-index: 1; --a: calc(var(--i) * 360deg / var(--n) - 90deg); position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%) rotate(var(--a)) translate(35cqi) rotate(calc(var(--a) * -1)); }
-  .loop__steps span { display: block; padding: 0.55rem 1rem; border-radius: 99rem; background: #000; color: var(--crema); font-weight: 700; font-size: clamp(0.8rem, 3.4cqi, 1.05rem); white-space: nowrap; }
+  .loop__steps span { display: block; padding: 0.55rem 1rem; border-radius: 99rem; background: #000; color: var(--on-dark); font-weight: 700; font-size: clamp(0.8rem, 3.4cqi, 1.05rem); white-space: nowrap; }
   .loop__center { position: absolute; inset: 0; display: grid; place-items: center; font-size: clamp(1.25rem, 7cqi, 2.1rem); font-weight: 800; letter-spacing: -0.04em; }
   .care__list ul { margin-top: 1rem; }
   .care__list li a { display: grid; grid-template-columns: 5.5rem 1fr auto; grid-template-rows: auto auto; gap: 0.15rem 1rem; align-items: center; padding-block: 0.9rem; border-top: 1px solid var(--line); text-decoration: none; }

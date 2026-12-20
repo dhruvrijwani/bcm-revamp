@@ -1,0 +1,142 @@
+/* Colour palettes for review. The design is built on tokens (main.css), so a palette is only a new set of
+   values. <html data-palette="…"> is set before first paint by the script in head.js, from ?palette= or the
+   last choice. No attribute = Latte, the v1 design as reviewed.
+
+   latte   v1 as built: latte cream, black type, espresso bands, one bright colour per service
+   roast   neutral dark coffee: espresso ground, cream type, muted earthy service colours
+   live    the colours of blackcoffee.media today: near-black, grey type, tan gold, coffee-brown bands */
+
+/* ---------- service colours: every page reads --svc-<slug>, falling back to the v1 hex ---------- */
+:root[data-palette="roast"] {
+  --crema: #18110D;
+  --latte: #251A14;
+  --milk: #EAE0D1;
+  --ink: #F1E7D9;
+  --ink-2: #CDBFAD;
+  --ink-3: #A6947F;
+  --espresso: #0C0806;
+  --on-dark: #F1E7D9;
+  --on-dark-2: #B9A893;
+  --roast: #C47A47;
+  --gold: #C8975A;
+  --gold-hi: #D9B079;
+  --line: rgb(241 231 217 / 0.14);
+
+  --svc-performance-marketing: #D9824F;
+  --svc-social-media-management: #C9929F;
+  --svc-seo-aeo-geo: #8EA2C6;
+  --svc-website-development-maintenance: #93B096;
+  --svc-content-creative: #AC9AC4;
+  --svc-retention-lifecycle: #84B3B4;
+  --svc-affiliate-marketing: #D6B46E;
+  color-scheme: dark;
+}
+
+:root[data-palette="live"] {
+  --crema: #111111;
+  --latte: #1C1C1C;
+  --milk: #E9E9E9;
+  --ink: #FFFFFF;
+  --ink-2: #D9D9D9;
+  --ink-3: #A3A3A3;
+  --espresso: #2A1F17;
+  --on-dark: #FFFFFF;
+  --on-dark-2: #CDB99E;
+  --roast: #C4A370;
+  --gold: #C4A370;
+  --gold-hi: #D6BA8B;
+  --line: rgb(255 255 255 / 0.13);
+
+  /* the live site has one accent, so the services share its tan, in steps */
+  --svc-performance-marketing: #C4A370;
+  --svc-social-media-management: #D8BF95;
+  --svc-seo-aeo-geo: #A98A5E;
+  --svc-website-development-maintenance: #E3D1AE;
+  --svc-content-creative: #B79868;
+  --svc-retention-lifecycle: #CDB283;
+  --svc-affiliate-marketing: #9E8058;
+  color-scheme: dark;
+}
+
+/* cards and chips that were milk-white become a raised surface */
+:root[data-palette="roast"] { --milk: #2E221B; }
+:root[data-palette="live"] { --milk: #222222; }
+
+/* each service page and the website green follow the palette's service colour */
+:root[data-palette] { --green: var(--svc-website-development-maintenance); }
+:root[data-palette] .page-service--performance-marketing { --svc: var(--svc-performance-marketing); }
+:root[data-palette] .page-service--social-media-management { --svc: var(--svc-social-media-management); }
+:root[data-palette] .page-service--seo-aeo-geo { --svc: var(--svc-seo-aeo-geo); }
+:root[data-palette] .page-service--website-development-maintenance { --svc: var(--svc-website-development-maintenance); }
+:root[data-palette] .page-service--content-creative { --svc: var(--svc-content-creative); }
+:root[data-palette] .page-service--retention-lifecycle { --svc: var(--svc-retention-lifecycle); }
+:root[data-palette] .page-service--affiliate-marketing { --svc: var(--svc-affiliate-marketing); }
+:root[data-palette] .f-C { --f: var(--svc-affiliate-marketing); }
+:root[data-palette] .f-S { --f: var(--svc-retention-lifecycle); }
+:root[data-palette] .f-L { --f: var(--svc-website-development-maintenance); }
+
+/* Surfaces that stay light in every palette (service colours, the closer, logo chips, form fields)
+   take the Latte text tokens back, so the copy on them stays dark. */
+:root[data-palette] :is(.pm-hero, .sm-hero, .se-hero, .wd-hero, .cc-hero, .rt-hero, .af-hero,
+  .page-service .header:not(.is-scrolled):not(.is-open) .header__bar,
+  .stack__inner, .swatch, .drawer__services a, .related2__list a, .also__list a, .closer,
+  .index__row a:hover, .index__row a:focus-visible, .wall__grid li:hover,
+  .product--network a, .cc-ugc__card, .hubprod--network a, .mega__product--network,
+  .pm-results .result > a, .chalo__nums .result > a, .three__list li:nth-child(3),
+  .toolrow li, .tools li, .ledger thead th, .field, .index__tools .mark, .work-item__stack .mark, .inline-cta) {
+  --ink: #140C08; --ink-2: #33261C; --ink-3: #54443A; --crema: #F2E8D9; --gold: #7E5A2E; --milk: #F4ECE0; --line: rgb(0 0 0 / 0.16);
+  color: var(--ink);
+}
+:root[data-palette] .se-hero__text { color: var(--ink-2); }
+:root[data-palette] .page-service--seo-aeo-geo .header:not(.is-scrolled):not(.is-open) .wordmark b { color: var(--gold); }
+:root[data-palette] .index__row a:hover .index__name::before { background: var(--ink); }
+/* the creator network cards: a quiet cream instead of peach, the roast colour on the button */
+:root[data-palette] :is(.product--network a, .cc-ugc__card, .hubprod--network a, .mega__product--network) { background: #EFE3D2; }
+:root[data-palette] .cc-ugc__card:hover { background: #E6D6C1; }
+:root[data-palette] :is(.product--network .product__cta, .cc-ugc__go, .hubprod--network .hubprod__go) { background: var(--roast); }
+/* tinted panels on the performance and SEO pages */
+:root[data-palette] :is(.engine--meta, .engine--googleads, .three__list li:nth-child(2)) { background: color-mix(in srgb, var(--svc) 16%, var(--milk)); }
+:root[data-palette] .three__list li:nth-child(3) { background: var(--svc); }
+/* client logos are drawn as one-colour silhouettes: light on the dark grounds */
+:root[data-palette] :is(.marquee img, .wall__grid img) { filter: brightness(0) invert(1); opacity: 0.78; }
+:root[data-palette] .wall__grid li:hover img { filter: brightness(0); opacity: 0.85; }
+/* hatched placeholders */
+:root[data-palette] :is(.slot, .result--pending) { background: repeating-linear-gradient(135deg, rgb(255 255 255 / 0.05) 0 2px, transparent 2px 14px), var(--milk); border-color: rgb(255 255 255 / 0.28); }
+:root[data-palette] :is(.is-dark .slot .ph, .slot--dark .ph) { background: #F2E8D9; color: #000; }
+
+/* ---------- the few places v1 wrote a light colour directly ---------- */
+:root[data-palette] .header.is-scrolled,
+:root[data-palette] .header.is-open { background: color-mix(in srgb, var(--crema) 90%, transparent); box-shadow: 0 1px 0 var(--line); }
+:root[data-palette] .header__nav a:hover,
+:root[data-palette] .chips button:hover { background: color-mix(in srgb, var(--ink) 8%, transparent); }
+:root[data-palette] .mega { box-shadow: 0 1px 0 var(--line), 0 30px 60px -30px rgb(0 0 0 / 0.7); }
+:root[data-palette] .newsletter input { border-color: color-mix(in srgb, var(--on-dark) 30%, transparent); }
+:root[data-palette] .footer__offices { border-top-color: color-mix(in srgb, var(--on-dark) 18%, transparent); }
+/* bands that sit on the page colour need an edge once the page is dark too */
+:root[data-palette] .footer,
+:root[data-palette] .proof,
+:root[data-palette] .voices,
+:root[data-palette] .story,
+:root[data-palette] .operate,
+:root[data-palette] .is-dark { box-shadow: inset 0 1px 0 var(--line); }
+
+/* ---------- the palette switcher (prototype only) ---------- */
+.palette { position: fixed; left: 1rem; bottom: 1rem; z-index: 150; display: flex; align-items: center; gap: 0.25rem; padding: 0.3rem; border-radius: 99rem;
+  background: rgb(20 14 10 / 0.88); color: #F2E8D9; box-shadow: 0 10px 30px -10px rgb(0 0 0 / 0.5), inset 0 0 0 1px rgb(255 255 255 / 0.1);
+  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); font: 600 0.8125rem/1 var(--font); }
+.palette__label { padding: 0 0.6rem 0 0.7rem; color: #C7B49C; }
+.palette button { display: inline-flex; align-items: center; gap: 0.45rem; min-height: 2.25rem; padding: 0 0.85rem 0 0.5rem; border: 0; border-radius: 99rem; background: none; color: inherit; font: inherit; cursor: pointer; }
+.palette button:hover { background: rgb(255 255 255 / 0.08); }
+.palette button[aria-pressed="true"] { background: #F2E8D9; color: #000; }
+.palette__dots { display: inline-flex; }
+.palette__dots i { width: 0.85rem; height: 0.85rem; border-radius: 50%; box-shadow: 0 0 0 1.5px rgb(20 14 10 / 0.9); }
+.palette__dots i + i { margin-left: -0.3rem; }
+.palette__hide { width: 2.25rem; padding: 0 !important; justify-content: center; color: #C7B49C !important; }
+.palette.is-min .palette__label, .palette.is-min button:not(.palette__hide):not([aria-pressed="true"]) { display: none; }
+@media (max-width: 40em) {
+  .palette { left: 0.5rem; bottom: 0.5rem; }
+  .palette__label { display: none; }
+  .palette button span:not(.palette__dots) { display: none; }
+  .palette button { padding: 0 0.5rem; }
+}
+@media print { .palette { display: none; } }

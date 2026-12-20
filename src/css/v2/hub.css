@@ -20,7 +20,7 @@
     .index__short { grid-column: 2; }
     .index__caps { grid-column: 2; }
     .index__tools { grid-column: 3; grid-row: 1; justify-self: end; }
-    .index__go { grid-column: 3; grid-row: 2; justify-self: end; display: grid; place-items: center; width: 3rem; height: 3rem; border-radius: 50%; background: #000; color: var(--crema); transition: transform 0.4s var(--ease); }
+    .index__go { grid-column: 3; grid-row: 2; justify-self: end; display: grid; place-items: center; width: 3rem; height: 3rem; border-radius: 50%; background: #000; color: var(--on-dark); transition: transform 0.4s var(--ease); }
     .index__row a:hover .index__go { transform: rotate(-45deg); }
   }
 

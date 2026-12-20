@@ -25,6 +25,8 @@ const json = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
 const data = (n) => json(`data/${n}.json`);
 const ctx = Object.fromEntries(['site', 'nav', 'services', 'faqs', 'work', 'testimonials', 'jobs', 'pages', 'posts', 'categories', 'legal', 'team', 'clients', 'projects'].map((n) => [n, data(n)]));
 ctx.images = json('data/images.json');
+// Service colours are written as tokens, so a palette (src/css/v2/palettes.css) can restate them. The hex stays as the fallback.
+for (const s of ctx.services) { s.hex = s.color; s.color = `var(--svc-${s.slug}, ${s.hex})`; }
 
 // Each service has its own layout.
 const SERVICE_PAGES = {
